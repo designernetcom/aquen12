@@ -78,7 +78,7 @@ const NAV_LINKS = [
 const HERO_STATS = [
   {
     icon: Droplet,
-    value: 6,
+    value: 4,
     suffix: "",
     label: "Core service categories",
     code: "SOLUTIONS",
@@ -159,92 +159,59 @@ const CAPABILITIES = [
 const SERVICES = [
   {
     icon: Droplet,
-    title: "Water Treatment Plants",
-    size: "large",
+    title: "Water Treatment Plant",
     desc: "Complete raw-to-potable water systems engineered for consistent output, from municipal intake to industrial process water.",
     items: [
-      "Raw Water Treatment Plants",
-      "Filtration Systems",
-      "Softener Plants",
-      "Demineralization (DM) Plants",
-      "Reverse Osmosis (RO) Systems",
-      "Ultra Filtration (UF) Systems",
+      "Pressure Sand Filter / Multi Grade Filter & Dual Media Filter",
+      "Activated Carbon Filter",
+      "Water Softener",
+      "Iron Removal Plant",
+      "Fluoride Removal Plant",
+      "Reverse Osmosis (RO) Plants",
     ],
 
     image: "/home-abt.png",
   },
   {
     icon: Recycle,
-    title: "Wastewater Treatment",
-    size: "medium",
+    title: "Wastewater Treatment Plants",
     desc: "Treatment and reuse systems built to meet discharge norms and recover water for secondary use.",
     items: [
-      "Sewage Treatment Plants (STP)",
-      "Effluent Treatment Plants (ETP)",
-      "Package STP & ETP Systems",
-      "Grey Water Recycling Systems",
-      "Industrial Wastewater Treatment",
+      "STP - MBBR Technology",
+      "STP - MBR Technology",
+      "STP - SBR Technology",
+      "STP - Package FRP",
+      "Effluent Treatment Plant - MBBR",
+      "Grey Water Treatment Plant",
     ],
     image: "/banner/water-treatment.png",
   },
   {
     icon: Wrench,
-    title: "Operation & Maintenance",
-    size: "medium",
-    desc: "Round-the-clock plant operation backed by preventive schedules, so performance never depends on luck.",
+    title: "Water & Wastewater Components",
+    desc: "The equipment, media, controls and process components that keep treatment systems reliable and serviceable.",
     items: [
-      "Annual Maintenance Contracts (AMC)",
-      "Plant Operation",
-      "Preventive Maintenance",
-      "Chemical Supply",
-      "Performance Monitoring",
-      "Breakdown Support",
+      "FRP Vessels",
+      "Distribution Systems",
+      "Dosing Pump",
+      "Instrumentation",
+      "RO Control Panel",
+      "Air Blower",
     ],
-    image: "/banner/operation-maintenance.png",
+    image: "/frp-vessels-hero.png",
   },
   {
     icon: Factory,
     title: "Fabrication & Engineering",
-    size: "large",
-    desc: "In-house fabrication of pressure-rated vessels and skids, built to spec and pressure-tested before dispatch.",
+    desc: "In-house fabrication and engineered storage solutions, built to specification and prepared for dependable site installation.",
     items: [
-      "MS & SS Pressure Vessel Fabrication",
-      "Storage Tanks",
-      "Pressure Filters",
-      "Skid-Mounted Systems",
-      "Custom Process Equipment",
-      "Piping Fabrication & Installation",
+      "SS-304 / SS-316 Fabrication",
+      "HDPE Tanks",
+      "Zinc-Aluminium Tanks",
+      "FRP Water Storage & Chemical Tanks",
+      "ETP / STP Tanks - MSEP / MSRL",
     ],
-    image:
-      "/banner/fabrication-engineering.png",
-  },
-  {
-    icon: FlaskConical,
-    title: "Advanced Biological Treatment",
-    size: "small",
-    desc: "Biological processes for demanding effluent loads and tight footprints.",
-    items: [
-      "MBBR (Moving Bed Biofilm Reactor)",
-      "MBR (Membrane Bioreactor)",
-      "SBR Process",
-      "ASP Process",
-    ],
-    image:
-      "/banner/advanced-biological.png",
-  },
-  {
-    icon: Cog,
-    title: "Retrofitting & Upgradation",
-    size: "small",
-    desc: "Upgrade an aging plant without rebuilding it from scratch.",
-    items: [
-      "Capacity Enhancement",
-      "Technology Upgradation",
-      "Energy Saving Modifications",
-      "Automation & PLC Integration",
-      "Performance Improvement of Existing Plants",
-    ],
-    image: "/banner/retrofitting.png",
+    image: "/banner/fabrication-engineering.png",
   },
 ];
 
@@ -491,7 +458,7 @@ const PROCESS = [
 ];
 
 const STATISTICS = [
-  { value: 6, suffix: "", label: "Core Service Groups" },
+  { value: 4, suffix: "", label: "Core Service Groups" },
   { value: 11, suffix: "", label: "Industries Served" },
   { value: 3, suffix: "", label: "Production Disciplines" },
   { value: 4, suffix: "", label: "Authorized Product Lines" },
@@ -1146,7 +1113,7 @@ export default function Home() {
               {CAPABILITIES.map((c) => <div className="cap-chip" key={c.label}><c.icon size={18} /> {c.label}</div>)}
             </div>
             <div className="overview-counters">
-              <div><Counter value={6} suffix="" /><span className="oc-label">Core service groups</span></div>
+              <div><Counter value={4} suffix="" /><span className="oc-label">Core service groups</span></div>
               <div><Counter value={11} suffix="" /><span className="oc-label">Industries served</span></div>
               <div><Counter value={3} suffix="" /><span className="oc-label">Production disciplines</span></div>
             </div>
