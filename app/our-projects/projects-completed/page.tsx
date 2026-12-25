@@ -1,13 +1,22 @@
 "use client";
-import { useEffect, useRef, useState, useCallback } from "react";
-
-import { Activity, Recycle, MapPinned, ShieldCheck, ClipboardList, GitBranch, Cog, Truck, FlaskConical, CheckCircle2,
-         Zap, Wrench, Quote, MapPin, Building2, Gauge, Calendar, ChevronLeft, ChevronRight, ArrowRight, MessageCircle, Clock
- } from "lucide-react";
+import {
+  Activity,
+  Recycle,
+  MapPinned,
+  ShieldCheck,
+  ClipboardList,
+  GitBranch,
+  Cog,
+  Truck,
+  FlaskConical,
+  CheckCircle2,
+  Zap,
+  Wrench,
+  Quote,
+} from "lucide-react";
 
 import Header from "../../layouts/header";
 import Footer from "../../layouts/footer";
-import { ReactNode } from "react";
 import "./projects-completed.css";
 
 
@@ -22,33 +31,34 @@ import "./projects-completed.css";
 const PEO_CARDS = [
   {
     icon: Activity,
-    code: "STAGE 01",
-    title: "Current Execution Status",
-    text: "Each project is shown with its current stage so visitors can understand whether the work is in engineering, manufacturing, dispatch, installation, pre-commissioning or trial-run preparation.",
+    code: "DELIVERY 01",
+    title: "Delivered Plant Performance",
+    text: "Completed projects are presented with their treatment application, site reference and installation status so visitors can see proven delivery outcomes.",
   },
   {
     icon: Recycle,
-    code: "STAGE 02",
-    title: "Treatment Technologies Covered",
-    text: "Ongoing work includes sewage treatment, effluent treatment, oil-water separation, RO, DM, UF, filtration, water recycling, reuse and zero liquid discharge solutions.",
+    code: "DELIVERY 02",
+    title: "Treatment Applications Delivered",
+    text: "The completed portfolio covers iron removal, fluoride removal, reverse osmosis and hospital water-treatment installations.",
   },
   {
     icon: MapPinned,
-    code: "STAGE 03",
-    title: "Site-Based Coordination",
-    text: "Layouts, piping routes, civil readiness, equipment access, electrical panels, instruments and utility connections are coordinated according to actual site conditions.",
+    code: "DELIVERY 03",
+    title: "Site Execution Across India",
+    text: "Site references span Assam, Bihar, Punjab, Rajasthan and Kashmir, demonstrating field execution across different climates and operating conditions.",
   },
   {
     icon: ShieldCheck,
-    code: "STAGE 04",
-    title: "Commissioning-Ready Delivery",
-    text: "Execution is planned around outlet quality, reuse goals, compliance norms, hydraulic performance, operator safety and long-term serviceability after handover.",
+    code: "DELIVERY 04",
+    title: "Handover & Service Readiness",
+    text: "Each installation is completed with practical access, controls and service considerations to support reliable operation after handover.",
   },
 ];
 
 
 // section 3
 
+/*
 const EXJ_STEPS = [
   {
     icon: ClipboardList,
@@ -81,7 +91,41 @@ const EXJ_STEPS = [
     text: "The plant is stabilized for outlet quality, flow rate, pressure, recovery, sludge handling and operator readiness before handover with O&M guidance and service support.",
   },
 ];
+*/
 
+
+const EXJ_STEPS_COMPLETED = [
+  {
+    icon: ClipboardList,
+    title: "Site Survey & Water Analysis",
+    text: "Inlet water quality, flow, iron, fluoride, hardness, TDS and end-use requirements are reviewed before the treatment route is finalized.",
+  },
+  {
+    icon: GitBranch,
+    title: "Process Design & Equipment Selection",
+    text: "The process route, vessel material, filtration media, pumps, controls and capacity are selected for the required treatment outcome.",
+  },
+  {
+    icon: Cog,
+    title: "Fabrication, Assembly & Testing",
+    text: "Treatment vessels, skids, piping and electrical panels are fabricated, assembled and tested before dispatch to the project site.",
+  },
+  {
+    icon: Truck,
+    title: "Site Installation & Commissioning",
+    text: "Equipment is installed with interconnecting piping, electrical connections, testing and commissioning support at the customer site.",
+  },
+  {
+    icon: FlaskConical,
+    title: "Performance Verification",
+    text: "The completed plant is checked against flow, pressure and treated-water quality requirements during the trial and stabilization period.",
+  },
+  {
+    icon: CheckCircle2,
+    title: "Handover & Service Support",
+    text: "Operators receive the completed system with operating guidance, service access and ongoing support for dependable plant performance.",
+  },
+];
 
 //  section 4
 
@@ -89,145 +133,66 @@ const FZP_ITEMS = [
   {
     icon: ShieldCheck,
     num: "01",
-    title: "Compliance-Focused Treatment Output",
-    text: "Correct pump sizing, pressure loss control, dosing optimization, membrane protection and instrumentation help reduce power use, chemical waste and operating instability.",
+    title: "Verified Treatment Performance",
+    text: "Completed plants are evaluated for flow, pressure and treated-water quality against the intended application requirements.",
   },
   {
     icon: Zap,
     num: "02",
-    title: "Energy & Chemical Efficiency",
-    text: "Plants are planned with service access for valves, pumps, blowers, filters, membranes, dosing tanks, instruments and electrical panels so maintenance teams can work safely after commissioning.",
+    title: "Built for Serviceability",
+    text: "Vessels, pumps, controls, piping and panels are arranged for safe access, maintenance and dependable long-term operation.",
   },
   {
     icon: Wrench,
     num: "03",
-    title: "Serviceable Plant Layout",
-    text: "Plants are planned with access for valves, pumps, blowers, filters, membranes, dosing tanks, instruments and electrical panels so maintenance teams can work safely and quickly.",
+    title: "Operational Handover Ready",
+    text: "Completed installations are supported with operating guidance, commissioning checks and service support for the customer team.",
   },
 ];
 
 
 // section 5
 
-const LPD_FILTERS = [
-  { key: "all", label: "All Projects" },
-  { key: "oil", label: "Water Treatment / OWS" },
-  { key: "work", label: "STP / Sewage" },
-  { key: "team", label: "ETP / Effluent" },
-  { key: "events", label: "RO / DM / UF" },
-  { key: "projects", label: "ZLD / Reuse" },
+const COMPLETED_PROJECTS = [
+  {
+    eyebrow: "Iron Removal",
+    title: "Iron Removal Plant Installations",
+    image: "/projects/completed/iron-removal.png",
+    alt: "Completed and in-progress iron removal plant installations across India",
+    summary:
+      "FRP, MSEP and MSRL iron-removal systems delivered across multiple sites and capacities.",
+  },
+  {
+    eyebrow: "Fluoride Removal",
+    title: "Fluoride Removal Plant Installations",
+    image: "/projects/completed/fluoride-removal.png",
+    alt: "Completed and in-progress fluoride removal plant installations across India",
+    summary:
+      "Fluoride-removal plants with site-wise water-quality results and capacities from 10 to 50 cubic metres per hour.",
+  },
+  {
+    eyebrow: "Double Pass RO",
+    title: "Completed RO Installations",
+    image: "/projects/completed/completed-ro-installations.png",
+    alt: "Completed double-pass RO installations at hospitals and factories",
+    summary:
+      "Completed double-pass RO systems installed for hospitals, pharmaceutical, chemical and food-processing facilities.",
+  },
+  {
+    eyebrow: "Hospital Water Treatment",
+    title: "Kashmir Hospital RO Projects",
+    image: "/projects/completed/kashmir-hospitals-ro.png",
+    alt: "Completed and in-progress hospital RO installations in Kashmir",
+    summary:
+      "Hospital RO installations across Kashmir, including completed handovers and current commissioning-stage references.",
+  },
 ];
- 
-const LPD_PROJECTS = [
-  { cat: "oil", badge: "Water Treatment Plant", title: "Water Treatment Plant", image: "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=80", alt: "Automobile Workshop OWS oil water separator ongoing project", location: "Maharashtra", industry: "Municipal/Government", capacity: "200 MLD", started: "2019", stage: "Execution" },
-  { cat: "oil", badge: "Oil Water Separator", title: "Heavy Engineering OWS", image: "https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=900&q=80", alt: "Heavy Engineering OWS oil water separator ongoing project", location: "Chakan, Maharashtra", industry: "Engineering", capacity: "75 KLD", started: "2020", stage: "Manufacturing Stage" },
-  { cat: "oil", badge: "Oil Water Separator", title: "Food Processing Oil Trap", image: "https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=900&q=80", alt: "Food Processing Oil Trap oil water separator ongoing project", location: "Nashik, Maharashtra", industry: "Food Processing", capacity: "40 KLD", started: "2018", stage: "Site Installation" },
-  { cat: "oil", badge: "Oil Water Separator", title: "Commercial Kitchen OWS", image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=80", alt: "Commercial Kitchen OWS oil water separator ongoing project", location: "Mumbai, Maharashtra", industry: "Hospitality", capacity: "25 KLD", started: "2021", stage: "Pre-Commissioning" },
-  { cat: "oil", badge: "Oil Water Separator", title: "Petrochemical OWS Package", image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80", alt: "Petrochemical OWS Package oil water separator ongoing project", location: "Dahej, Gujarat", industry: "Petrochemical", capacity: "150 KLD", started: "2019", stage: "Piping & Erection" },
-  { cat: "oil", badge: "Oil Water Separator", title: "Steel Plant OWS", image: "https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?auto=format&fit=crop&w=900&q=80", alt: "Steel Plant OWS oil water separator ongoing project", location: "Jamshedpur, Jharkhand", industry: "Steel Industry", capacity: "120 KLD", started: "2020", stage: "Panel Integration" },
-  { cat: "oil", badge: "Oil Water Separator", title: "Railway Depot OWS", image: "https://images.unsplash.com/photo-1581091870622-2d7e6b2f1660?auto=format&fit=crop&w=900&q=80", alt: "Railway Depot OWS oil water separator ongoing project", location: "Nagpur, Maharashtra", industry: "Railway Depot", capacity: "80 KLD", started: "2018", stage: "Equipment Dispatch" },
-  { cat: "oil", badge: "Oil Water Separator", title: "Logistics Hub OWS", image: "https://images.unsplash.com/photo-1581094480465-4e6c25fb4a52?auto=format&fit=crop&w=900&q=80", alt: "Logistics Hub OWS oil water separator ongoing project", location: "Bhiwandi, Maharashtra", industry: "Logistics", capacity: "60 KLD", started: "2021", stage: "Trial Run Planned" },
- 
-  { cat: "work", badge: "STP / Sewage", title: "Luxury Residential Township STP", image: "https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=900&q=80", alt: "Luxury Residential Township STP sewage treatment plant project", location: "Pune, Maharashtra", industry: "Residential Township", capacity: "1.5 MLD", started: "2019", stage: "Piping & Erection" },
-  { cat: "work", badge: "STP / Sewage", title: "Integrated Housing Society STP", image: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=900&q=80", alt: "Integrated Housing Society STP sewage treatment plant project", location: "Mumbai, Maharashtra", industry: "Housing Society", capacity: "850 KLD", started: "2020", stage: "Panel Integration" },
-  { cat: "work", badge: "STP / Sewage", title: "Commercial IT Park STP", image: "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=80", alt: "Commercial IT Park STP sewage treatment plant project", location: "Hinjewadi, Pune", industry: "Commercial / IT Park", capacity: "1.2 MLD", started: "2018", stage: "Equipment Dispatch" },
-  { cat: "work", badge: "STP / Sewage", title: "Five Star Hotel STP", image: "https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=900&q=80", alt: "Five Star Hotel STP sewage treatment plant project", location: "Goa", industry: "Hotel & Hospitality", capacity: "600 KLD", started: "2021", stage: "Trial Run Planned" },
-  { cat: "work", badge: "STP / Sewage", title: "Hospital Campus STP", image: "https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=900&q=80", alt: "Hospital Campus STP sewage treatment plant project", location: "Nashik, Maharashtra", industry: "Healthcare / Hospital", capacity: "400 KLD", started: "2019", stage: "Engineering Stage" },
-  { cat: "work", badge: "STP / Sewage", title: "Educational Institute STP", image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=900&q=80", alt: "Educational Institute STP sewage treatment plant project", location: "Nagpur, Maharashtra", industry: "Education Campus", capacity: "300 KLD", started: "2020", stage: "Manufacturing Stage" },
-  { cat: "work", badge: "STP / Sewage", title: "Municipal Sewage Treatment Plant", image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=80", alt: "Municipal Sewage Treatment Plant sewage treatment plant project", location: "Solapur, Maharashtra", industry: "Municipal Infrastructure", capacity: "5 MLD", started: "2017", stage: "Site Installation" },
-  { cat: "work", badge: "STP / Sewage", title: "Industrial Township STP", image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80", alt: "Industrial Township STP sewage treatment plant project", location: "Dahej, Gujarat", industry: "Industrial Township", capacity: "2 MLD", started: "2018", stage: "Pre-Commissioning" },
- 
-  { cat: "team", badge: "ETP / Effluent", title: "Pharmaceutical ETP Plant", image: "https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=900&q=80", alt: "Pharmaceutical ETP Plant effluent treatment plant ongoing project", location: "Pune, Maharashtra", industry: "Pharmaceutical Manufacturing", capacity: "350 KLD", started: "2020", stage: "Engineering Stage" },
-  { cat: "team", badge: "ETP / Effluent", title: "Textile Dyeing ETP Plant", image: "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=80", alt: "Textile Dyeing ETP Plant effluent treatment plant ongoing project", location: "Surat, Gujarat", industry: "Textile Processing", capacity: "1.2 MLD", started: "2019", stage: "Manufacturing Stage" },
-  { cat: "team", badge: "ETP / Effluent", title: "Food Processing ETP Plant", image: "https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=900&q=80", alt: "Food Processing ETP Plant effluent treatment plant ongoing project", location: "Nashik, Maharashtra", industry: "Food & Beverages", capacity: "500 KLD", started: "2021", stage: "Site Installation" },
-  { cat: "team", badge: "ETP / Effluent", title: "Chemical Industry ETP Plant", image: "https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=900&q=80", alt: "Chemical Industry ETP Plant effluent treatment plant ongoing project", location: "Ankleshwar, Gujarat", industry: "Chemical Manufacturing", capacity: "900 KLD", started: "2018", stage: "Pre-Commissioning" },
-  { cat: "team", badge: "ETP / Effluent", title: "Dairy Processing ETP Plant", image: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=900&q=80", alt: "Dairy Processing ETP Plant effluent treatment plant ongoing project", location: "Ahmednagar, Maharashtra", industry: "Dairy Industry", capacity: "300 KLD", started: "2020", stage: "Piping & Erection" },
-  { cat: "team", badge: "ETP / Effluent", title: "Automobile Component ETP", image: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=900&q=80", alt: "Automobile Component ETP effluent treatment plant ongoing project", location: "Chakan, Pune", industry: "Automobile Components", capacity: "250 KLD", started: "2021", stage: "Panel Integration" },
-  { cat: "team", badge: "ETP / Effluent", title: "Brewery Effluent Treatment Plant", image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=80", alt: "Brewery Effluent Treatment Plant effluent treatment plant ongoing project", location: "Aurangabad, Maharashtra", industry: "Beverage Processing", capacity: "600 KLD", started: "2019", stage: "Equipment Dispatch" },
-  { cat: "team", badge: "ETP / Effluent", title: "Paper Mill ETP Plant", image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80", alt: "Paper Mill ETP Plant effluent treatment plant ongoing project", location: "Vapi, Gujarat", industry: "Paper & Pulp", capacity: "1.5 MLD", started: "2018", stage: "Trial Run Planned" },
- 
-  { cat: "events", badge: "RO / DM / UF", title: "Industrial RO Plant", image: "https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=900&q=80", alt: "Industrial RO Plant water treatment plant ongoing project", location: "Pune, Maharashtra", industry: "Manufacturing", capacity: "100 KLD", started: "2020", stage: "Piping & Erection" },
-  { cat: "events", badge: "RO / DM / UF", title: "DM Water Plant", image: "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=80", alt: "DM Water Plant water treatment plant ongoing project", location: "Mumbai, Maharashtra", industry: "Boiler Feed Water", capacity: "50 KLD", started: "2021", stage: "Panel Integration" },
-  { cat: "events", badge: "RO / DM / UF", title: "UF Filtration System", image: "https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=900&q=80", alt: "UF Filtration System water treatment plant ongoing project", location: "Bengaluru, Karnataka", industry: "Process Water", capacity: "200 KLD", started: "2019", stage: "Equipment Dispatch" },
-  { cat: "events", badge: "RO / DM / UF", title: "RO + UF Plant", image: "https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=900&q=80", alt: "RO + UF Plant water treatment plant ongoing project", location: "Chennai, Tamil Nadu", industry: "Industrial Utility", capacity: "250 KLD", started: "2020", stage: "Trial Run Planned" },
-  { cat: "events", badge: "RO / DM / UF", title: "Two Pass RO Plant", image: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=900&q=80", alt: "Two Pass RO Plant water treatment plant ongoing project", location: "Hyderabad, Telangana", industry: "Pharma Utility", capacity: "150 KLD", started: "2021", stage: "Engineering Stage" },
-  { cat: "events", badge: "RO / DM / UF", title: "Softener + RO System", image: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=900&q=80", alt: "Softener + RO System water treatment plant ongoing project", location: "Ahmedabad, Gujarat", industry: "Commercial Utility", capacity: "80 KLD", started: "2022", stage: "Manufacturing Stage" },
-  { cat: "events", badge: "RO / DM / UF", title: "DM Plant for Power Boiler", image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=80", alt: "DM Plant for Power Boiler water treatment plant ongoing project", location: "Nagpur, Maharashtra", industry: "Power / Boiler", capacity: "75 KLD", started: "2018", stage: "Site Installation" },
-  { cat: "events", badge: "RO / DM / UF", title: "Packaged Drinking RO", image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80", alt: "Packaged Drinking RO water treatment plant ongoing project", location: "Goa", industry: "Bottling Plant", capacity: "120 KLD", started: "2020", stage: "Pre-Commissioning" },
- 
-  { cat: "projects", badge: "ZLD / Reuse", title: "Textile ZLD Plant", image: "https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=900&q=80", alt: "Textile ZLD Plant zero liquid discharge plant ongoing project", location: "Surat, Gujarat", industry: "Textile Processing", capacity: "1 MLD", started: "2019", stage: "Engineering Stage" },
-  { cat: "projects", badge: "ZLD / Reuse", title: "Pharma ZLD System", image: "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=80", alt: "Pharma ZLD System zero liquid discharge plant ongoing project", location: "Hyderabad, Telangana", industry: "Pharmaceutical", capacity: "500 KLD", started: "2020", stage: "Manufacturing Stage" },
-  { cat: "projects", badge: "ZLD / Reuse", title: "Chemical ZLD Plant", image: "https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=900&q=80", alt: "Chemical ZLD Plant zero liquid discharge plant ongoing project", location: "Ankleshwar, Gujarat", industry: "Chemical Manufacturing", capacity: "750 KLD", started: "2018", stage: "Site Installation" },
-  { cat: "projects", badge: "ZLD / Reuse", title: "ETP + RO + MEE System", image: "https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=900&q=80", alt: "ETP + RO + MEE System zero liquid discharge plant ongoing project", location: "Vapi, Gujarat", industry: "Industrial Effluent Reuse", capacity: "600 KLD", started: "2019", stage: "Pre-Commissioning" },
-  { cat: "projects", badge: "ZLD / Reuse", title: "Dyeing Unit ZLD", image: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=900&q=80", alt: "Dyeing Unit ZLD zero liquid discharge plant ongoing project", location: "Tiruppur, Tamil Nadu", industry: "Textile Dyeing", capacity: "400 KLD", started: "2020", stage: "Piping & Erection" },
-  { cat: "projects", badge: "ZLD / Reuse", title: "Automobile Reuse Plant", image: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=900&q=80", alt: "Automobile Reuse Plant zero liquid discharge plant ongoing project", location: "Chakan, Pune", industry: "Automobile Industry", capacity: "250 KLD", started: "2021", stage: "Panel Integration" },
-  { cat: "projects", badge: "ZLD / Reuse", title: "Food Industry Reuse Plant", image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=80", alt: "Food Industry Reuse Plant zero liquid discharge plant ongoing project", location: "Nashik, Maharashtra", industry: "Food & Beverages", capacity: "300 KLD", started: "2020", stage: "Equipment Dispatch" },
-  { cat: "projects", badge: "ZLD / Reuse", title: "Common ZLD Facility", image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80", alt: "Common ZLD Facility zero liquid discharge plant ongoing project", location: "MIDC Tarapur, Maharashtra", industry: "Industrial Estate", capacity: "2 MLD", started: "2017", stage: "Trial Run Planned" },
-];
-
-
-
-
-
-
 
 // Functions
-
-// section 5
-
-function getStagePhase(stage: string) {
-  if (stage.includes("Engineering")) return "lpd-phase-engineering";
-  if (stage.includes("Manufacturing")) return "lpd-phase-manufacturing";
-  if (
-    stage.includes("Site Installation") ||
-    stage.includes("Piping") ||
-    stage.includes("Panel Integration")
-  )
-    return "lpd-phase-installation";
-  if (stage.includes("Dispatch")) return "lpd-phase-dispatch";
-  if (stage.includes("Pre-Commissioning") || stage.includes("Trial Run"))
-    return "lpd-phase-commissioning";
-  return "lpd-phase-execution";
-}
-
-
-
-
 
 // Export default
 
 export default function Page() {
-
-
-//  section 5
-
-  const [activeFilter, setActiveFilter] = useState("all");
-  const trackRef = useRef<HTMLDivElement | null>(null);
- 
-  const visibleProjects =
-    activeFilter === "all"
-      ? LPD_PROJECTS
-      : LPD_PROJECTS.filter((p) => p.cat === activeFilter);
- 
-  const handleFilterClick = (key: string) => {
-    setActiveFilter(key);
-    if (trackRef.current) {
-      trackRef.current.scrollTo({ left: 0, behavior: "auto" });
-    }
-  };
- 
-  const scrollByCard = (direction: number) => {
-    if (!trackRef.current) return;
-    const card = trackRef.current.querySelector(".lpd-card");
-    const cardWidth = card ? card.getBoundingClientRect().width : 320;
-    trackRef.current.scrollBy({
-      left: direction * (cardWidth + 20),
-      behavior: "smooth",
-    });
-  };
-
-
-
 
 
   return (
@@ -241,24 +206,23 @@ export default function Page() {
             <div className="life-hero-grid">
               <div className="life-hero-copy">
                 <span className="life-kicker">
-                  Ongoing Water &amp; Wastewater Projects Under Execution
+                  Completed Water &amp; Wastewater Projects
                 </span>
                 <h1>
-                  Live Ongoing Projects <span>by Aquen Fluid</span>
+                  Completed Projects <span>by Aquen Fluid</span>
                 </h1>
                 <p>
-                  Explore Aquen Fluid projects currently under engineering,
-                  manufacturing, installation and commissioning across STP, ETP,
-                  RO, DM, UF, OWS, ZLD and water-reuse systems. This page
-                  highlights live project categories, capacities, locations,
-                  industries and current execution stages.
+                  Explore completed Aquen Fluid installations across iron removal,
+                  fluoride removal, reverse osmosis and hospital water-treatment
+                  systems. This page highlights delivered project references,
+                  applications, site locations and treatment capacities.
                 </p>
                 <div className="life-hero-actions">
                   <a className="btn btn-green" href="#gallery">
-                    View Ongoing Projects
+                    View Completed Projects
                   </a>
                   <a className="btn btn-outline-white" href="#contact-footer">
-                    Discuss Your Project
+                    Plan Your Project
                   </a>
                 </div>
               </div>
@@ -282,20 +246,20 @@ export default function Page() {
    <section className="peo-section" id="culture">
       <div className="peo-container">
         <div className="peo-head">
-          <span className="peo-kicker">Live Project Overview</span>
+          <span className="peo-kicker">Completed Project Portfolio</span>
           <h2 className="peo-title">
             <span className="peo-title-line">
-              Aquen Fluid Ongoing Projects Show Active Execution
+              Aquen Fluid Completed Projects Demonstrate Proven Site Delivery
             </span>
             <span className="peo-title-line">
               Across Water &amp; Wastewater Treatment Sites
             </span>
           </h2>
           <p className="peo-sub">
-            This page is focused on Aquen Fluid projects where work is currently in progress.
-            It covers live water and wastewater treatment assignments moving through
-            design review, drawing approval, procurement, manufacturing, dispatch,
-            site installation, pre-commissioning and trial-run stages.
+            This page presents completed Aquen Fluid installations and selected
+            commissioning-stage references. It covers water-treatment systems
+            delivered for municipal, industrial and hospital applications across
+            multiple regions of India.
           </p>
         </div>
  
@@ -321,22 +285,21 @@ export default function Page() {
       <div className="exj-grid-bg" aria-hidden="true" />
       <div className="exj-container">
         <div className="exj-head">
-          <span className="exj-kicker">How Ongoing Projects Move Forward</span>
+          <span className="exj-kicker">How Completed Projects Reach Handover</span>
           <h2 className="exj-title">
-            How Aquen Fluid Tracks Live Treatment Projects from Site Study to Commissioning
+            From Design to Successful Treatment-Plant Handover
           </h2>
           <p className="exj-sub">
-            Every ongoing project follows a controlled workflow from site study to
-            commissioning readiness. The treatment process and equipment package are
-            finalized according to inlet quality, flow load, site space, reuse target,
-            discharge requirement and utility availability.
+            Each completed installation follows a controlled route from site survey
+            and process design through fabrication, installation, commissioning,
+            performance verification and operator handover.
           </p>
         </div>
  
         <div className="exj-timeline">
-          {EXJ_STEPS.map((step, i) => (
+          {EXJ_STEPS_COMPLETED.map((step, i) => (
             <div className="exj-step" key={step.title}>
-              {i !== EXJ_STEPS.length - 1 && <span className="exj-step-line" />}
+              {i !== EXJ_STEPS_COMPLETED.length - 1 && <span className="exj-step-line" />}
               <div className="exj-step-icon">
                 <step.icon size={22} />
               </div>
@@ -355,15 +318,14 @@ export default function Page() {
     <section className="fzp-section" id="growth">
       <div className="fzp-container">
         <div className="fzp-head">
-          <span className="fzp-kicker">Ongoing Project Focus Areas</span>
+          <span className="fzp-kicker">Completed Project Highlights</span>
           <h2 className="fzp-title">
-            Live Treatment Projects Planned for Compliance, Reuse and Reliable
-            Operation
+            Delivered Treatment Systems Built for Reliable Operation
           </h2>
           <p className="fzp-sub">
-            For Aquen Fluid, an ongoing project is not only material movement; it is
-            controlled progress across engineering, manufacturing, installation
-            quality, testing and operational readiness.
+            Completed projects demonstrate the Aquen Fluid approach to process
+            selection, equipment quality, site execution, commissioning and
+            long-term serviceability.
           </p>
         </div>
  
@@ -373,15 +335,14 @@ export default function Page() {
           </div>
           <div>
             <h3>
-              From process approval to manufacturing, site erection and
-              pre-commissioning, Aquen Fluid focuses on hydraulic balance, treatment
-              efficiency, automation logic, safety access and long-term plant
-              reliability.
+              From process approval to fabrication, site erection and commissioning,
+              Aquen Fluid focuses on hydraulic balance, treatment efficiency,
+              automation logic, safety access and long-term plant reliability.
             </h3>
             <p>
-              Ongoing STP, ETP, OWS, RO, DM, UF, ZLD and filtration projects are
-              configured to meet discharge, reuse, process-water or recycling
-              targets based on actual application requirements.
+              The completed portfolio includes iron-removal, fluoride-removal,
+              reverse-osmosis and hospital water-treatment systems delivered for
+              demanding field applications.
             </p>
           </div>
         </div>
@@ -405,90 +366,31 @@ export default function Page() {
     <section className="lpd-section" id="gallery">
       <div className="lpd-container">
         <div className="lpd-head">
-          <span className="lpd-kicker">Ongoing Project Categories</span>
-          <h2 className="lpd-title">
-            Ongoing Aquen Fluid Projects by Treatment Technology and Industry
-          </h2>
+          <span className="lpd-kicker">Completed Project Categories</span>
+          <h2 className="lpd-title">Aquen Fluid Completed Project Portfolio</h2>
           <p className="lpd-sub">
-            Browse the live project categories below to see where Aquen Fluid work is
-            currently progressing. Each card shares the treatment type, project
-            location, industry segment, capacity and present execution stage.
+            Explore completed installation references across iron removal, fluoride
+            removal, reverse osmosis and hospital water-treatment systems.
           </p>
         </div>
- 
-        <div className="lpd-filters" role="tablist" aria-label="Project category filters">
-          {LPD_FILTERS.map((f) => (
-            <button
-              type="button"
-              role="tab"
-              aria-selected={activeFilter === f.key}
-              key={f.key}
-              className={`lpd-filter ${activeFilter === f.key ? "lpd-filter--active" : ""}`}
-              onClick={() => handleFilterClick(f.key)}
-            >
-              {f.label}
-            </button>
+
+        <div className="lpd-grid">
+          {COMPLETED_PROJECTS.map((project, index) => (
+            <article className="lpd-card" key={project.title}>
+              <div className="lpd-card-media">
+                <img
+                  src={project.image}
+                  alt={project.alt}
+                  loading={index < 2 ? "eager" : "lazy"}
+                />
+                <span className="lpd-card-badge">{project.eyebrow}</span>
+              </div>
+              <div className="lpd-card-body">
+                <h3>{project.title}</h3>
+                <p>{project.summary}</p>
+              </div>
+            </article>
           ))}
-        </div>
- 
-        <div className="lpd-count">
-          Showing {visibleProjects.length} of {LPD_PROJECTS.length} projects
-        </div>
- 
-        <div className="lpd-slider">
-          <button
-            type="button"
-            className="lpd-arrow lpd-arrow--prev"
-            aria-label="Previous projects"
-            onClick={() => scrollByCard(-1)}
-          >
-            <ChevronLeft size={20} />
-          </button>
- 
-          <div className="lpd-track" ref={trackRef}>
-            {visibleProjects.map((p) => (
-              <article className="lpd-card" key={p.title}>
-                <div className="lpd-card-media">
-                  <img src={p.image} alt={p.alt} loading="lazy" />
-                  <span className="lpd-card-badge">{p.badge}</span>
-                </div>
-                <div className="lpd-card-body">
-                  <h3>{p.title}</h3>
-                  <div className="lpd-meta-grid">
-                    <div className="lpd-meta">
-                      <MapPin size={13} />
-                      <span>{p.location}</span>
-                    </div>
-                    <div className="lpd-meta">
-                      <Building2 size={13} />
-                      <span>{p.industry}</span>
-                    </div>
-                    <div className="lpd-meta">
-                      <Gauge size={13} />
-                      <span>{p.capacity}</span>
-                    </div>
-                    <div className="lpd-meta">
-                      <Calendar size={13} />
-                      <span>Since {p.started}</span>
-                    </div>
-                  </div>
-                  <div className="lpd-stage-row">
-                    <span className={`lpd-stage-dot ${getStagePhase(p.stage)}`} />
-                    <span className="lpd-stage-label">{p.stage}</span>
-                  </div>
-                </div>
-              </article>
-            ))}
-          </div>
- 
-          <button
-            type="button"
-            className="lpd-arrow lpd-arrow--next"
-            aria-label="Next projects"
-            onClick={() => scrollByCard(1)}
-          >
-            <ChevronRight size={20} />
-          </button>
         </div>
       </div>
     </section>

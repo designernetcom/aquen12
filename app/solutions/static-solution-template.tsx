@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Check, ChevronRight, CircleAlert, Download } from "lucide-react";
+import { ArrowRight, Check, ChevronRight, CircleAlert, Download, FileText } from "lucide-react";
 import type { ReactNode } from "react";
 
 import Footer from "@/app/layouts/footer";
@@ -84,11 +84,28 @@ export default function StaticSolutionTemplate({ solution }: { solution: StaticS
         {solution.visualReferences?.length ? <section className={`${styles.section} ${styles.lightSection}`} id="visual-references">
           <div className={styles.container}>
             <SectionHeading eyebrow={`${solution.title.toUpperCase()} VISUALS`} title={`${solution.title} references`}>Reference visuals for {solution.title}, presented for project discussion and equipment confirmation.</SectionHeading>
-            <div className={styles.visualReferenceGrid}>
+            <div className={`${styles.visualReferenceGrid} ${solution.visualReferences.length > 2 ? styles.visualReferenceGridWide : ""}`}>
               {solution.visualReferences.map((reference) => <figure className={styles.visualReferenceFigure} key={reference.src}>
                 <Image src={reference.src} alt={reference.alt} width={reference.width} height={reference.height} />
                 <figcaption><span>{reference.label}</span><strong>{reference.title}</strong></figcaption>
               </figure>)}
+            </div>
+          </div>
+        </section> : null}
+
+        {solution.documents?.length ? <section className={`${styles.section} ${styles.documentsSection}`} id="technical-documents">
+          <div className={styles.container}>
+            <SectionHeading eyebrow="TECHNICAL DOCUMENTS" title="Project references, ready to download">The supplied PDFs are included as project references. Confirm the current design basis, dimensions and scope before fabrication or installation.</SectionHeading>
+            <div className={styles.documentsGrid}>
+              {solution.documents.map((document) => <article className={styles.documentCard} key={document.href}>
+                <div className={styles.documentIcon}><FileText size={21} aria-hidden="true" /></div>
+                <div className={styles.documentCopy}>
+                  <span>PDF reference</span>
+                  <h3>{document.label}</h3>
+                  <p>{document.description}</p>
+                </div>
+                <a className={styles.documentLink} href={document.href} download={document.downloadName}>Download PDF <Download size={16} aria-hidden="true" /></a>
+              </article>)}
             </div>
           </div>
         </section> : null}

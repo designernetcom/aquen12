@@ -43,11 +43,22 @@
 .lightSection { background: #f3fafc; }
 .darkSection { color: #fff; background: linear-gradient(135deg, #031b45, #064e6b); }
 .visualReferenceGrid { display: grid; gap: 24px; }
+.visualReferenceGridWide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .visualReferenceFigure { overflow: hidden; margin: 0; border: 1px solid var(--line); border-radius: 20px; background: #fff; box-shadow: 0 14px 32px rgba(5,44,101,.07); }
 .visualReferenceFigure img { display: block; width: 100%; height: auto; }
+.visualReferenceGridWide .visualReferenceFigure img { aspect-ratio: 4 / 3; object-fit: cover; }
 .visualReferenceFigure figcaption { display: flex; align-items: baseline; justify-content: space-between; gap: 18px; padding: 16px 19px; }
 .visualReferenceFigure figcaption span { color: var(--blue); font-size: 10px; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; }
 .visualReferenceFigure figcaption strong { color: var(--navy); font-size: 15px; }
+.documentsSection { background: #fff; }
+.documentsGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.documentCard { display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: start; padding: 22px; border: 1px solid var(--line); border-radius: 20px; background: #f8fcfd; box-shadow: 0 12px 28px rgba(5,44,101,.05); }
+.documentIcon { display: grid; width: 45px; height: 45px; place-items: center; border-radius: 13px; background: #e4f7fb; color: var(--blue); }
+.documentCopy span { color: var(--blue); font-size: 10px; font-weight: 900; letter-spacing: .12em; text-transform: uppercase; }
+.documentCopy h3 { margin: 8px 0 7px; color: var(--navy); font-size: 17px; line-height: 1.3; }
+.documentCopy p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
+.documentLink { grid-column: 1 / -1; display: inline-flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 3px; padding-top: 14px; border-top: 1px solid #dce9ec; color: var(--navy); font-size: 13px; font-weight: 900; text-decoration: none; }
+.documentLink svg { color: var(--blue); }
 .sectionHeading { max-width: 830px; margin-bottom: 32px; }
 .sectionHeading > span { display: block; margin-bottom: 12px; color: var(--blue); font-size: 10px; font-weight: 900; letter-spacing: .15em; text-transform: uppercase; }
 .darkSection .sectionHeading > span, .ctaSection .sectionHeading > span { color: var(--cyan); }
@@ -127,7 +138,7 @@
   .heroMetrics { grid-template-columns: 1fr; }
   .heroVisual { min-height: 330px; }
   .section, .faqSection, .relatedSection, .ctaSection { padding: 68px 0; }
-  .processGrid, .cardGrid, .darkGrid, .relatedGrid, .splitGrid { grid-template-columns: 1fr; }
+  .processGrid, .cardGrid, .darkGrid, .relatedGrid, .splitGrid, .visualReferenceGridWide, .documentsGrid { grid-template-columns: 1fr; }
   .splitGrid { gap: 30px; }
   .tableWrap { border-radius: 15px; }
   .tableWrap th, .tableWrap td { padding: 13px 14px; }

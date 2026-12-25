@@ -32,6 +32,12 @@ export type StaticSolution = {
     label: string;
     ariaLabel: string;
   };
+  documents?: {
+    href: string;
+    downloadName: string;
+    label: string;
+    description: string;
+  }[];
   stats: { value: string; label: string }[];
   overview: string;
   process: { title: string; description: string }[];
@@ -1358,6 +1364,33 @@ export const STATIC_SOLUTION_PAGES: StaticSolution[] = [
     image: "/zinc-aluminium-tanks-hero.png",
     imageAlt: "Zinc-aluminium modular water storage tank with bolted panels and internal supports",
     heroImageFit: "contain",
+    visualReferences: [
+      { src: "/zinc-aluminium-tanks-aerial-01.jpeg", alt: "Aerial view of a zinc-aluminium storage tank above a treatment plant", width: 1204, height: 1600, label: "Aerial project view", title: "Elevated storage tank and treatment plant" },
+      { src: "/zinc-aluminium-tanks-aerial-02.jpeg", alt: "Aerial view of the roof and wall panels of a zinc-aluminium storage tank", width: 1204, height: 1600, label: "Aerial project view", title: "Roof, wall panels and access platform" },
+      { src: "/zinc-aluminium-tanks-installed-01.jpeg", alt: "Installed zinc-aluminium tank with ladder, piping and pump connections", width: 1204, height: 1600, label: "Installed reference", title: "Tank with process connections" },
+      { src: "/zinc-aluminium-tanks-installed-02.jpeg", alt: "Two large zinc-aluminium modular tanks installed at an industrial site", width: 864, height: 1152, label: "Installation reference", title: "Multiple modular tanks" },
+      { src: "/zinc-aluminium-tanks-elevated.jpeg", alt: "Zinc-aluminium tank mounted on a structural support tower", width: 1280, height: 963, label: "Elevated reference", title: "Tank on structural staging" },
+    ],
+    brochure: {
+      href: "/zinc-aluminium-tanks-gamma-12-adb.pdf",
+      downloadName: "GAMMA 12 ADB.pdf",
+      label: "Download project PDF",
+      ariaLabel: "Download the GAMMA 12 ADB zinc-aluminium tank project PDF",
+    },
+    documents: [
+      {
+        href: "/zinc-aluminium-tanks-gamma-12-adb.pdf",
+        downloadName: "GAMMA 12 ADB.pdf",
+        label: "GAMMA 12 ADB",
+        description: "Supplied project PDF reference for the zinc-aluminium tank scope.",
+      },
+      {
+        href: "/zinc-aluminium-tanks-65-wti-dia-5-8m-ht-4-09m.pdf",
+        downloadName: "65-WTI Dia 5.8m Ht 4.09m.pdf",
+        label: "65-WTI · Dia 5.8 m · Ht 4.09 m",
+        description: "Supplied dimensional/project PDF reference for the tank arrangement.",
+      },
+    ],
     stats: [{ value: "Zinc-Al", label: "Coated panel option" }, { value: "Modular", label: "Bolted assembly" }, { value: "Custom", label: "Storage geometry" }],
     overview: "Zinc-aluminium tanks are assembled from coated panels with seals, supports and accessories selected for the storage duty. Foundation, panel coating, liner, roof, level, overflow, access and internal loads must be designed together for the water quality and site conditions.",
     process: [
@@ -1440,6 +1473,24 @@ export const STATIC_SOLUTION_PAGES: StaticSolution[] = [
     image: "/etp-stp-tanks-msep-msrl-hero.png",
     imageAlt: "MSEP and MSRL wastewater treatment tanks with aeration and access platforms",
     heroImageFit: "contain",
+    visualReferences: [
+      {
+        src: "/ms-vessel-stp-etp-tanks.png",
+        alt: "MS vessels, STP tanks and ETP tanks product reference sheet",
+        width: 2960,
+        height: 4169,
+        label: "Product reference",
+        title: "MS vessels, STP and ETP tanks",
+      },
+    ],
+    documents: [
+      {
+        href: "/ms-vessel-stp-etp-tanks-catalog.pdf",
+        downloadName: "MS Vessel STP ETP Tanks.pdf",
+        label: "MS Vessel, STP and ETP Tanks catalogue",
+        description: "Product catalogue reference for fabricated MS vessels, STP tanks and ETP tanks.",
+      },
+    ],
     stats: [{ value: "MSEP", label: "Fabricated option" }, { value: "MSRL", label: "Lined steel option" }, { value: "ETP / STP", label: "Process tank duty" }],
     overview: "Fabricated ETP and STP tanks are designed around wastewater chemistry, hydraulic retention, loading, mixing, aeration, access and civil or skid installation. MSEP and MSRL are retained here as project construction references; the final abbreviation, lining system and fabrication details should be confirmed in the approved drawing.",
     process: [

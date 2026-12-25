@@ -1,8 +1,8 @@
 import Link from 'next/link'
 import { ArrowUpRight, Droplets, Mail, MapPin, Phone } from 'lucide-react'
-import { FaFacebookF, FaInstagram, FaLinkedinIn, FaXTwitter } from 'react-icons/fa6'
 
 import styles from './footer.module.css'
+import { STATIC_SOLUTION_CATEGORIES } from '@/lib/data/static-solutions'
 
 const quickLinks = [
   { label: 'Home', href: '/' },
@@ -12,12 +12,7 @@ const quickLinks = [
   { label: 'Projects', href: '/#process' },
 ]
 
-const solutions = [
-  'RO & UF systems',
-  'ETP / STP plants',
-  'Plant operations & maintenance',
-  'Retrofitting & automation',
-]
+const solutions = STATIC_SOLUTION_CATEGORIES.map((category) => category.title)
 
 function Footer() {
   return (
@@ -41,12 +36,6 @@ function Footer() {
               <span>AQUEN <small>FLUID</small></span>
             </Link>
             <p>Reliable water and wastewater engineering for industrial, commercial, institutional and municipal applications.</p>
-            <div className={styles.socials} aria-label="Social media">
-              <a href="#" aria-label="Facebook"><FaFacebookF /></a>
-              <a href="#" aria-label="LinkedIn"><FaLinkedinIn /></a>
-              <a href="#" aria-label="Instagram"><FaInstagram /></a>
-              <a href="#" aria-label="X"><FaXTwitter /></a>
-            </div>
           </div>
 
           <nav className={styles.column} aria-label="Footer navigation">
@@ -62,14 +51,19 @@ function Footer() {
           <div className={`${styles.column} ${styles.contact}`}>
             <h3>Contact</h3>
             <div className={styles.contactItem}><MapPin size={18} /><span>Sr. 165/2/9, Alankapuram Rd, opp. Yashobhumi Society, Adarsha Nagar, Charholi Budruk, Pimpri-Chinchwad, Maharashtra 412105</span></div>
-            <a className={styles.contactItem} href="tel:+919622554445"><Phone size={18} /><span>+91 962255 4445</span></a>
+            <a className={styles.contactItem} href="tel:+919096645119"><Phone size={18} /><span>+91 9096645119</span></a>
             <a className={styles.contactItem} href="mailto:info@aquenfluid.com"><Mail size={18} /><span>info@aquenfluid.com</span></a>
+            <a className={styles.contactItem} href="mailto:ceo@aquenfluid.com"><Mail size={18} /><span>ceo@aquenfluid.com</span></a>
           </div>
         </div>
 
         <div className={styles.bottom}>
-          <span>© {new Date().getFullYear()} AQUEN Fluid. All rights reserved.</span>
-          <span>Transforming water. Preserving the future.</span>
+          <span>
+            All Rights Reserved Designed &amp; Developed By{' '}
+            <a href="https://www.netcom-india.com/index.html" target="_blank" rel="noreferrer">
+              Netcom Business Solutions Pvt Ltd
+            </a>
+          </span>
         </div>
       </div>
     </footer>

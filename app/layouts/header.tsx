@@ -15,7 +15,6 @@ const NAV_LINKS = [
 const COMPANY_LINKS = [
   { label: 'About Us', to: '/about' },
   { label: 'Infrastructure', to: '/infrastructure' },
-  { label: 'Leadership', to: '/leadership' },
   { label: 'Careers', to: '/careers' },
   { label: 'Vendor', to: '/vendor' },
 ]
@@ -306,7 +305,7 @@ export default function Header() {
             Get Quote <ArrowRight size={16} />
           </Link>
           <div className={styles['mm-contact-row']}>
-            <a href="tel:+919622554445" className={styles['mm-contact-chip']}>
+            <a href="tel:+919096645119" className={styles['mm-contact-chip']}>
               <Phone size={14} aria-hidden="true" /> Call us
             </a>
             <a href="mailto:info@aquenfluid.com" className={styles['mm-contact-chip']}>

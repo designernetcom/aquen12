@@ -1,10 +1,14 @@
 "use client";
-import { useEffect, useRef, useState, } from "react";
-import { ArrowRight, MessageCircle, Clock,  } from "lucide-react";
+import { useState } from "react";
 import Header from "../layouts/header";
 import Footer from "../layouts/footer";
 import { ReactNode } from "react";
 import "./contact.css";
+
+const CONTACT_PHONE = "+91 9096645119";
+const CONTACT_PHONE_HREF = "+919096645119";
+const CONTACT_EMAIL = "info@aquenfluid.com";
+const CEO_EMAIL = "ceo@aquenfluid.com";
 
 
 
@@ -136,99 +140,99 @@ const DEPTS_BY_PURPOSE: Record<
     {
       name: "Sales — Domestic",
       desc: "Project discussions, quotation requests and technical assistance.",
-      tel: "+91 962255 4445",
-      telHref: "+919622554445",
-      email: "info@aquenfluid.com",
+      tel: CONTACT_PHONE,
+      telHref: CONTACT_PHONE_HREF,
+      email: CONTACT_EMAIL,
     },
     {
       name: "Sales — International",
       desc: "Project discussions, quotation requests and technical assistance.",
-      tel: "+91 962255 4445",
-      telHref: "+919622554445",
-      email: "info@aquenfluid.com",
+      tel: CONTACT_PHONE,
+      telHref: CONTACT_PHONE_HREF,
+      email: CONTACT_EMAIL,
     },
     {
       name: "Purchase",
       desc: "Vendor registrations and supplier relationship queries.",
-      tel: "+91 962255 4445",
-      telHref: "+919622554445",
-      email: "info@aquenfluid.com",
+      tel: CONTACT_PHONE,
+      telHref: CONTACT_PHONE_HREF,
+      email: CONTACT_EMAIL,
     },
     {
       name: "HR",
       desc: "Job authentication, confirmation and career communication.",
-      tel: "+91 962255 4445",
-      telHref: "+919622554445",
-      email: "info@aquenfluid.com",
+      tel: CONTACT_PHONE,
+      telHref: CONTACT_PHONE_HREF,
+      email: CONTACT_EMAIL,
     },
   ],
   vendor: [
     {
       name: "Sales",
       desc: "Project discussions, quotation requests and technical assistance.",
-      tel: "+91 962255 4445",
-      telHref: "+919622554445",
-      email: "info@aquenfluid.com",
+      tel: CONTACT_PHONE,
+      telHref: CONTACT_PHONE_HREF,
+      email: CONTACT_EMAIL,
     },
     {
       name: "Purchase",
       desc: "Vendor registrations and supplier relationship queries.",
-      tel: "+91 962255 4445",
-      telHref: "+919622554445",
-      email: "info@aquenfluid.com",
+      tel: CONTACT_PHONE,
+      telHref: CONTACT_PHONE_HREF,
+      email: CONTACT_EMAIL,
     },
     {
       name: "HR",
       desc: "Job authentication, confirmation and career communication.",
-      tel: "+91 962255 4445",
-      telHref: "+919622554445",
-      email: "info@aquenfluid.com",
+      tel: CONTACT_PHONE,
+      telHref: CONTACT_PHONE_HREF,
+      email: CONTACT_EMAIL,
     },
   ],
   career: [
     {
       name: "Sales",
       desc: "Project discussions, quotation requests and technical assistance.",
-      tel: "+91 962255 4445",
-      telHref: "+919622554445",
-      email: "info@aquenfluid.com",
+      tel: CONTACT_PHONE,
+      telHref: CONTACT_PHONE_HREF,
+      email: CONTACT_EMAIL,
     },
     {
       name: "Purchase",
       desc: "Vendor registrations and supplier relationship queries.",
-      tel: "+91 962255 4445",
-      telHref: "+919622554445",
-      email: "info@aquenfluid.com",
+      tel: CONTACT_PHONE,
+      telHref: CONTACT_PHONE_HREF,
+      email: CONTACT_EMAIL,
     },
     {
       name: "HR",
       desc: "Job authentication, confirmation and career communication.",
-      tel: "+91 962255 4445",
-      telHref: "+919622554445",
-      email: "info@aquenfluid.com",
+      tel: CONTACT_PHONE,
+      telHref: CONTACT_PHONE_HREF,
+      email: CONTACT_EMAIL,
     },
   ],
   other: [
     {
       name: "Sales",
       desc: "Project discussions, quotation requests and technical assistance.",
-      tel: "+91 962255 4445",
-      telHref: "+919622554445",
-      email: "info@aquenfluid.com",
+      tel: CONTACT_PHONE,
+      telHref: CONTACT_PHONE_HREF,
+      email: CONTACT_EMAIL,
     },
     {
       name: "Purchase",
       desc: "Vendor registrations and supplier relationship queries.",
-      tel: "+91 962255 4445",
-      telHref: "+919622554445",
-      email: "info@aquenfluid.com",
+      tel: CONTACT_PHONE,
+      telHref: CONTACT_PHONE_HREF,
+      email: CONTACT_EMAIL,
     },
     {
       name: "HR",
       desc: "Job authentication, confirmation and career communication.",
-      tel: "+91 962255 4445",
-      telHref: "+919622554445",
-      email: "info@aquenfluid.com",
+      tel: CONTACT_PHONE,
+      telHref: CONTACT_PHONE_HREF,
+      email: CONTACT_EMAIL,
     },
   ],
 };
@@ -255,9 +259,9 @@ const OFFICES: Office[] = [
     address:
       "Sr. 165/2/9, Alankapuram Rd, opp. Yashobhumi Society, Adarsha Nagar, Charholi Budruk, Pimpri-Chinchwad, Maharashtra 412105",
     mapsHref:
-      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d120975.19820892993!2d73.73899711614696!3d18.64267156608166!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b8377fbdeab3%3A0x2c4265dab1a7a0f8!2sPimpri-Chinchwad%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1785758967969!5m2!1sen!2sin",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d432.654149520318!2d73.86919631322779!3d18.650010760771657!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c71a18596fad%3A0x3f80bc3a1c989504!2sAquen%20Fluid%20Technologies%20LLP!5e1!3m2!1sen!2sin!4v1798180592869!5m2!1sen!2sin",
     embedSrc:
-      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d120975.19820892993!2d73.73899711614696!3d18.64267156608166!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b8377fbdeab3%3A0x2c4265dab1a7a0f8!2sPimpri-Chinchwad%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1785758967969!5m2!1sen!2sin",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d432.654149520318!2d73.86919631322779!3d18.650010760771657!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c71a18596fad%3A0x3f80bc3a1c989504!2sAquen%20Fluid%20Technologies%20LLP!5e1!3m2!1sen!2sin!4v1798180592869!5m2!1sen!2sin",
   },
   // {
   //   key: "factory",
@@ -441,7 +445,7 @@ export default function Page() {
         </div>
  
         <div className="qc-grid">
-          <a className="qc-card" href="tel:+919622554445">
+          <a className="qc-card" href={`tel:${CONTACT_PHONE_HREF}`}>
             <span className="qc-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.92.33 1.82.63 2.68a2 2 0 0 1-.45 2.11L8.09 9.66a16 16 0 0 0 6.25 6.25l1.15-1.15a2 2 0 0 1 2.11-.45c.86.3 1.76.51 2.68.63A2 2 0 0 1 22 16.92z" />
@@ -450,14 +454,14 @@ export default function Page() {
             <h3 className="qc-card-title">Call Sales</h3>
             <p className="qc-card-text">For project and sales queries.</p>
             <span className="qc-card-value">
-              +91 962255 4445
+              {CONTACT_PHONE}
               <svg className="qc-card-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <path d="M9 6l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
             </span>
           </a>
  
-          <a className="qc-card" href="mailto:info@aquenfluid.com">
+          <a className="qc-card" href={`mailto:${CONTACT_EMAIL}`}>
             <span className="qc-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <rect x={3} y={5} width={18} height={14} rx={2} />
@@ -467,14 +471,14 @@ export default function Page() {
             <h3 className="qc-card-title">Email Requirement</h3>
             <p className="qc-card-text">Send your technical details.</p>
             <span className="qc-card-value">
-              info@aquenfluid.com
+              {CONTACT_EMAIL}
               <svg className="qc-card-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <path d="M9 6l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
             </span>
           </a>
  
-          <a className="qc-card" href="https://wa.me/919622554445" target="_blank" rel="noopener">
+          <a className="qc-card" href={`https://wa.me/${CONTACT_PHONE_HREF}`} target="_blank" rel="noopener">
             <span className="qc-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
@@ -485,6 +489,23 @@ export default function Page() {
             <p className="qc-card-text">Instant connect for quick project discussions.</p>
             <span className="qc-card-value">
               Message us
+              <svg className="qc-card-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M9 6l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </span>
+          </a>
+
+          <a className="qc-card" href={`mailto:${CEO_EMAIL}`}>
+            <span className="qc-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <rect x={3} y={5} width={18} height={14} rx={2} />
+                <path d="m3 7 9 6 9-6" />
+              </svg>
+            </span>
+            <h3 className="qc-card-title">CEO Office</h3>
+            <p className="qc-card-text">Reach the CEO&apos;s office directly.</p>
+            <span className="qc-card-value">
+              {CEO_EMAIL}
               <svg className="qc-card-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <path d="M9 6l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
@@ -849,9 +870,9 @@ export default function Page() {
                 <iframe
                   allowFullScreen
                   loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
+                  referrerPolicy="strict-origin-when-cross-origin"
                   src={office.embedSrc}
-                  title={`WTE ${office.title} Map`}
+                  title={`AQUEN ${office.title} Map`}
                 />
               </div>
             </div>

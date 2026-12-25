@@ -104,26 +104,6 @@
   line-height: 1.8;
 }
 
-.socials {
-  display: flex;
-  gap: 12px;
-  margin-top: 20px;
-}
-
-.socials a {
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  background: rgba(255, 255, 255, 0.1);
-  transition: transform 0.25s ease;
-}
-
-.socials a:hover {
-  transform: translateY(-2px);
-}
-
 .column {
   display: grid;
   gap: 12px;
@@ -317,26 +297,6 @@
   line-height: 1.75;
 }
 
-.socials {
-  gap: 10px;
-  margin-top: 24px;
-}
-
-.socials a {
-  width: 40px;
-  height: 40px;
-  border: 1px solid rgba(255, 255, 255, 0.13);
-  color: #fff;
-  background: rgba(255, 255, 255, 0.06);
-  transition: color 0.25s ease, background 0.25s ease, transform 0.25s ease;
-}
-
-.socials a:hover {
-  transform: translateY(-3px);
-  color: #052b52;
-  background: #58e0f5;
-}
-
 .column {
   display: flex;
   flex-direction: column;
@@ -403,6 +363,18 @@ a.contactItem:hover {
   padding-top: 24px;
   color: rgba(235, 247, 255, 0.44);
   font-size: 0.76rem;
+  justify-content: center;
+  text-align: center;
+}
+
+.bottom a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.bottom a:hover {
+  color: #fff;
 }
 
 @media (max-width: 900px) {
@@ -450,7 +422,6 @@ a.contactItem:hover {
 
 @media (prefers-reduced-motion: reduce) {
   .ctaButton,
-  .socials a,
   .column > a {
     transition: none;
   }
