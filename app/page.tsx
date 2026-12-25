@@ -184,7 +184,7 @@ const SERVICES = [
       "Effluent Treatment Plant - MBBR",
       "Grey Water Treatment Plant",
     ],
-    image: "/banner/water-treatment.png",
+    image: "/banner/wastewater-treatment-facility-collage.png",
   },
   {
     icon: Wrench,
@@ -198,7 +198,7 @@ const SERVICES = [
       "RO Control Panel",
       "Air Blower",
     ],
-    image: "/frp-vessels-hero.png",
+    image: "/banner/water-wastewater-components-infographic.png",
   },
   {
     icon: Factory,
@@ -211,7 +211,7 @@ const SERVICES = [
       "FRP Water Storage & Chemical Tanks",
       "ETP / STP Tanks - MSEP / MSRL",
     ],
-    image: "/banner/fabrication-engineering.png",
+    image: "/banner/fabrication-engineering-solutions.png",
   },
 ];
 
@@ -840,7 +840,8 @@ export default function Home() {
             <Reveal>
               <div className="eyebrow-row">
                 <span className="gauge-tick" />
-                <span className="eyebrow">Integrated Water Engineering</span>
+                <span className="eyebrow">About Aquen Fluid Technologies LLP
+</span>
               </div>
               <h1 className="hero-title manrope-font">
                 Precision-engineered water systems built to{" "}
@@ -1073,54 +1074,6 @@ export default function Home() {
         </section>
 
         <div className="flow-rule" />
-
-        {/* ================= ABOUT US ================= */}
-        <section id="about" className="section overview">
-        <div className="container overview-grid">
-          <Reveal className="overview-art">
-            <div className="overview-shape" />
-            <div className="overview-panel">
-              <svg viewBox="0 0 500 380" width="100%" xmlns="http://www.w3.org/2000/svg">
-                <rect width="500" height="380" fill="#eaf7ff" />
-                <rect x="40" y="200" width="90" height="130" rx="8" fill="#ffffff" stroke="#008CFF" strokeWidth="2" />
-                <rect x="150" y="150" width="110" height="180" rx="10" fill="#ffffff" stroke="#052C65" strokeWidth="2" />
-                <circle cx="205" cy="210" r="26" fill="#00C8FF" opacity="0.25" stroke="#008CFF" strokeWidth="2" />
-                <rect x="290" y="230" width="80" height="100" rx="8" fill="#ffffff" stroke="#008CFF" strokeWidth="2" />
-                <rect x="400" y="180" width="60" height="150" rx="8" fill="#ffffff" stroke="#052C65" strokeWidth="2" />
-                <line x1="130" y1="260" x2="150" y2="260" stroke="#008CFF" strokeWidth="4" />
-                <line x1="260" y1="270" x2="290" y2="270" stroke="#008CFF" strokeWidth="4" />
-                <line x1="370" y1="280" x2="400" y2="280" stroke="#008CFF" strokeWidth="4" />
-              </svg>
-            </div>
-            <div className="experience-badge">
-              <div className="eb-num">360°</div>
-              <div className="eb-label">Complete water &amp; wastewater capabilities</div>
-            </div>
-          </Reveal>
-
-          <Reveal delay={150}>
-            <div className="eyebrow-row"><span className="gauge-tick" /><span className="eyebrow">About Aquen Fluid Technologies LLP</span></div>
-            <h2 className="section-title" style={{maxWidth:560}}>
-              A full-service engineering partner for water, not just a contractor
-            </h2>
-            <p className="section-sub" style={{maxWidth:520}}>
-              We are a leading provider of water and wastewater treatment solutions,
-              delivering innovative, reliable and sustainable systems for industrial,
-              commercial, institutional and municipal applications. Aquen Fluid Technologies LLP brings design,
-              manufacturing, installation, commissioning, retrofitting, operation and
-              maintenance together to deliver complete treatment solutions.
-            </p>
-            <div className="cap-grid">
-              {CAPABILITIES.map((c) => <div className="cap-chip" key={c.label}><c.icon size={18} /> {c.label}</div>)}
-            </div>
-            <div className="overview-counters">
-              <div><Counter value={4} suffix="" /><span className="oc-label">Core service groups</span></div>
-              <div><Counter value={11} suffix="" /><span className="oc-label">Industries served</span></div>
-              <div><Counter value={3} suffix="" /><span className="oc-label">Production disciplines</span></div>
-            </div>
-          </Reveal>
-        </div>
-      </section>
 
         {/* ================= SERVICES ================= */}
         <section id="services" className="services-pro">

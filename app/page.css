@@ -1979,7 +1979,8 @@
 .svc-pro-card {
     display: grid;
     grid-template-columns: .9fr 1.1fr;
-    min-height: 590px;
+    height: 590px;
+    min-height: 0;
     overflow: hidden;
     border: 1px solid rgba(0, 140, 255, .13);
     border-radius: 32px;
@@ -2151,9 +2152,13 @@
 
 .svc-pro-visual {
     position: relative;
-    min-height: 590px;
+    height: 100%;
+    min-height: 0;
     overflow: hidden;
-    background: #dff5ff
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eef9ff
 }
 
 .svc-pro-visual img {
@@ -2177,17 +2182,15 @@
 }
 
 .svc-pro-card:hover .svc-pro-visual img {
-    transform: scale(1.045)
+    transform: scale(1.015)
 }
 
 .svc-pro-visual::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(90deg, rgba(255, 255, 255, .18), transparent 28%), linear-gradient(0deg, rgba(0, 100, 194, .42), transparent 58%), radial-gradient(circle at 80% 15%, rgba(0, 210, 255, .3), transparent 30%)
+    display: none
 }
 
 .svc-pro-caption {
+    display: none;
     position: absolute;
     z-index: 2;
     left: 25px;
@@ -2253,10 +2256,12 @@
     }
 
     .svc-pro-card {
-        grid-template-columns: 1fr
+        grid-template-columns: 1fr;
+        height: auto
     }
 
     .svc-pro-visual {
+        height: 420px;
         min-height: 420px;
         order: -1
     }
@@ -2280,7 +2285,8 @@
     }
 
     .svc-pro-visual {
-        min-height: 320px
+        height: 360px;
+        min-height: 360px
     }
 
     .svc-pro-caption {
@@ -4564,5 +4570,3 @@
   height: 60px;
   z-index: 1;
 }
-
-
