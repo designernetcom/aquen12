@@ -28,13 +28,13 @@ const BLX_POSTS = [
   { category: "Water Treatment", image: "uploads/blogs/1783489641-bandra-lake-rejuvenation-project-mumbai.webp", alt: "Bandra Lake (Talao) Rejuvenation Project Under BMC: Restoring Mumbai's Historic Water Body", title: "Bandra Lake (Talao) Rejuvenation Project Under BMC: Restoring Mumbai's Historic Water Body", excerpt: "The Bandra Lake (Talao) Rejuvenation Project under BMC is restoring one of Mumbai's historic lakes through scientific dewatering, desilting, and advanced MBR water treatment.", href: "blog-detail/bandra-lake-talao-rejuvenation-project-under-bmc-restoring-mumbai-s-historic-water-body.html" },
   { category: "Water Treatment", image: "uploads/blogs/1783398600-activated-carbon-filter-work-water-treatment.webp", alt: "How Does an Activated Carbon Filter Work in Water Treatment?", title: "How Does an Activated Carbon Filter Work in Water Treatment?", excerpt: "An Activated Carbon Filter plays a vital role in improving water quality by removing chlorine, organic contaminants, unpleasant taste, and odor through adsorption.", href: "blog-detail/how-does-an-activated-carbon-filter-work-in-water-treatment.html" },
   { category: "Wastewater Treatment", image: "uploads/blogs/1783312532-wastewater-treatment-solutions-food-beverage-industry.webp", alt: "Wastewater Treatment Solutions for the Food & Beverage Industry", title: "Wastewater Treatment Solutions for the Food & Beverage Industry", excerpt: "Food and beverage industries generate complex wastewater that requires efficient treatment to meet environmental regulations and support sustainable operations.", href: "blog-detail/wastewater-treatment-solutions-for-the-food-beverage-industry.html" },
-  { category: "Water Treatment", image: "uploads/blogs/1783142285-how-wte-delivers-sustainable-water-management-solutions.webp", alt: "How WTE Delivers Sustainable Water Management Solutions", title: "How WTE Delivers Sustainable Water Management Solutions", excerpt: "Discover how WTE Infra Projects Pvt. Ltd. delivers sustainable Water Management solutions through advanced industrial water treatment and water recycling systems.", href: "blog-detail/how-wte-delivers-sustainable-water-management-solutions.html" },
+  { category: "Water Treatment", image: "uploads/blogs/1783142285-how-wte-delivers-sustainable-water-management-solutions.webp", alt: "How Aquen Fluid Technologies LLP Delivers Sustainable Water Management Solutions", title: "How Aquen Fluid Technologies LLP Delivers Sustainable Water Management Solutions", excerpt: "Discover how Aquen Fluid Technologies LLP delivers sustainable Water Management solutions through advanced industrial water treatment and water recycling systems.", href: "blog-detail/how-wte-delivers-sustainable-water-management-solutions.html" },
   { category: "STP", image: "uploads/blogs/1783052472-signs-your-sewage-treatment-plant-needs-an-upgrade.webp", alt: "Signs Your Sewage Treatment Plant Needs an Upgrade", title: "Signs Your Sewage Treatment Plant Needs an Upgrade", excerpt: "Learn the key signs that indicate your Sewage Treatment Plant needs an upgrade. Discover common operational issues, maintenance best practices, and practical solutions.", href: "blog-detail/signs-your-sewage-treatment-plant-needs-an-upgrade.html" },
   { category: "Water Treatment", image: "uploads/blogs/1782966102-china-solar-desalination-technology-water-treatment.webp", alt: "China's New Solar-Powered Desalination Technology: A Breakthrough in Water Treatment", title: "China's New Solar-Powered Desalination Technology: A Breakthrough in Water Treatment", excerpt: "China's latest Solar Desalination Technology showcases how renewable energy is transforming modern water treatment technology by converting seawater into freshwater more sustainably.", href: "blog-detail/china-s-new-solar-powered-desalination-technology-a-breakthrough-in-water-treatment.html" },
   { category: "Water Treatment", image: "uploads/blogs/1782881699-industrial-water-treatment-plant-manufacturer-in-Ahmedabad.webp", alt: "Industrial Water Treatment Plant Manufacturer in Ahmedabad", title: "Industrial Water Treatment Plant Manufacturer in Ahmedabad", excerpt: "Looking for a reliable Water Treatment Plant Manufacturer in Ahmedabad? Learn how to choose the right industrial water treatment solution and explore technologies like RO, UF, STP, ETP, DM, and ZLD.", href: "blog-detail/industrial-water-treatment-plant-manufacturer-in-ahmedabad.html" },
   { category: "Water Treatment", image: "uploads/blogs/1782793355-industrial-water-treatment-solutions-for-chemical-industry.webp", alt: "Industrial Water Treatment Solutions for the Chemical Industry", title: "Industrial Water Treatment Solutions for the Chemical Industry", excerpt: "Chemical manufacturing requires reliable water treatment systems to ensure efficient production, equipment protection, and environmental compliance.", href: "blog-detail/industrial-water-treatment-solutions-for-the-chemical-industry.html" },
   { category: "Wastewater Treatment", image: "uploads/blogs/1782707453-wastewater-reuse-agriculture-industry-kenya.webp", alt: "How to Reuse Wastewater for Agriculture and Industry in Kenya", title: "How to Reuse Wastewater for Agriculture and Industry in Kenya", excerpt: "As water scarcity grows in Kenya, treated wastewater is becoming a reliable source for agriculture and industrial operations using STP, ETP, MBR, MBBR, UF, and RO.", href: "blog-detail/how-to-reuse-wastewater-for-agriculture-and-industry-in-kenya.html" },
-  { category: "Water Treatment", image: "uploads/blogs/1782448078-wte-leading-water-treatment-plant-manufacturers-in-india.webp", alt: "WTE Is Among the Leading Water Treatment Plant Manufacturers in India", title: "WTE Is Among the Leading Water Treatment Plant Manufacturers in India", excerpt: "WTE is among the trusted Water Treatment Plant Manufacturers in India, delivering customized water and wastewater treatment solutions for diverse industries.", href: "blog-detail/wte-is-among-the-leading-water-treatment-plant-manufacturers-in-india.html" },
+  { category: "Water Treatment", image: "uploads/blogs/1782448078-wte-leading-water-treatment-plant-manufacturers-in-india.webp", alt: "Aquen Fluid Technologies LLP Is Among the Leading Water Treatment Plant Manufacturers in India", title: "Aquen Fluid Technologies LLP Is Among the Leading Water Treatment Plant Manufacturers in India", excerpt: "Aquen Fluid Technologies LLP is among the trusted Water Treatment Plant Manufacturers in India, delivering customized water and wastewater treatment solutions for diverse industries.", href: "blog-detail/wte-is-among-the-leading-water-treatment-plant-manufacturers-in-india.html" },
   { category: "ETP", image: "uploads/blogs/1782362791-10-biggest-mistakes-choosing-etp-plant.webp", alt: "10 Biggest Mistakes to Avoid When Choosing an ETP Plant", title: "10 Biggest Mistakes to Avoid When Choosing an ETP Plant", excerpt: "Choosing the right Effluent Treatment Plant (ETP) is critical for efficient industrial wastewater treatment and long-term compliance.", href: "blog-detail/10-biggest-mistakes-to-avoid-when-choosing-an-etp-plant.html" },
   { category: "Wastewater Treatment", image: "uploads/blogs/1782275159-industrial-wastewater-treatment-africa.webp", alt: "Industrial Wastewater Treatment in Africa: Challenges and Solutions", title: "Industrial Wastewater Treatment in Africa: Challenges and Solutions", excerpt: "Modern industrial wastewater treatment facility in Africa designed for water recycling, sustainability, and regulatory compliance.", href: "blog-detail/industrial-wastewater-treatment-in-africa-challenges-and-solutions.html" },
   { category: "ETP", image: "uploads/blogs/1782186323-how-to-select-the-right-etp-plant-for-water-treatment.webp", alt: "How to Select the Right ETP Plant for Water Treatment", title: "How to Select the Right ETP Plant for Water Treatment", excerpt: "Selecting the right ETP plant is essential for achieving environmental compliance, reducing operating costs, and improving water management.", href: "blog-detail/how-to-select-the-right-etp-plant-for-water-treatment.html" },
@@ -103,7 +103,7 @@ const LR_ARTICLES = [
   },
   {
     tag: "PR Update",
-    title: "WTE communicates its project delivery approach for treatment plant requirements.",
+    title: "Aquen Fluid Technologies LLP communicates its project delivery approach for treatment plant requirements.",
     text: "Coverage of engineering discipline, manufacturing capability and site execution support.",
     href: "#",
   },
@@ -181,14 +181,14 @@ export default function Page() {
                   PR, Blog & <span>Expert Insights</span>
                 </h1>
                 <p>
-                    Press notes, industry perspectives and practical insights from WTE’s work across water treatment, wastewater management, manufacturing and project execution.
+                    Press notes, industry perspectives and practical insights from Aquen Fluid Technologies LLP’s work across water treatment, wastewater management, manufacturing and project execution.
                 </p>
                 <div className="life-hero-actions">
                   <a className="btn btn-green" href="#gallery">
                     Read Insights
                   </a>
                   <a className="btn btn-outline-white" href="#contact-footer">
-                    Connect With WTE
+                    Connect With Aquen Fluid Technologies LLP
                   </a>
                 </div>
               </div>
@@ -201,7 +201,7 @@ export default function Page() {
         <div className="prm-rule-row">
           <span className="prm-rule-label">Perspective</span>
           <span className="prm-rule-line" />
-          <span className="prm-rule-meta">WTE Editorial</span>
+              <span className="prm-rule-meta">Aquen Fluid Technologies LLP Editorial</span>
         </div>
  
         <div className="prm-grid">
@@ -210,7 +210,7 @@ export default function Page() {
               Clear communication around serious treatment work.
             </h2>
             <p>
-              WTE&rsquo;s PR and blog space brings together company viewpoints,
+              Aquen Fluid Technologies LLP&rsquo;s PR and blog space brings together company viewpoints,
               project-led learnings and practical communication from the water
               and wastewater treatment sector.
             </p>
@@ -231,7 +231,7 @@ export default function Page() {
             <span className="prm-note-chip">Editorial Focus</span>
             <h3>Built for insight, not just announcements.</h3>
             <p>
-              Every article is designed to help readers understand WTE&rsquo;s
+              Every article is designed to help readers understand Aquen Fluid Technologies LLP&rsquo;s
               engineering approach, project discipline, treatment capabilities
               and the role of technology in long-term plant performance.
             </p>
@@ -244,7 +244,7 @@ export default function Page() {
       <div className="blx-container">
         <div className="blx-head">
           <span className="blx-kicker">Latest Blogs</span>
-          <h2 className="blx-title">Explore WTE Blogs &amp; PR Updates</h2>
+          <h2 className="blx-title">Explore Aquen Fluid Technologies LLP Blogs &amp; PR Updates</h2>
           <p className="blx-sub">
             Read expert articles, company updates and technical insights on water
             treatment, wastewater treatment, STP, ETP, RO, ZLD and industrial water
@@ -359,7 +359,7 @@ export default function Page() {
           <h2 className="lr-title">Recent PR notes and blog articles.</h2>
           <p className="lr-sub">
             A clean reading archive for company communication, technical
-            perspectives and sector-focused updates from WTE.
+            perspectives and sector-focused updates from Aquen Fluid Technologies LLP.
           </p>
         </div>
  

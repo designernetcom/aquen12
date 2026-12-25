@@ -2067,6 +2067,10 @@ font-optical-sizing: auto;
   gap: 36px;
   align-items: start;
 }
+
+.wte-cf-grid--single {
+  grid-template-columns: minmax(0, 1fr);
+}
  
 /* ---------- FORM CARD ---------- */
  

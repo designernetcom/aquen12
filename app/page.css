@@ -376,6 +376,24 @@
     color: #fff;
 }
 
+.hero-brand-name {
+    display: inline-flex;
+    align-items: center;
+    min-height: 34px;
+    margin-bottom: 16px;
+    padding: 7px 14px;
+    border: 1px solid rgba(127, 233, 255, 0.34);
+    border-radius: 999px;
+    color: #d9f9ff;
+    background: rgba(5, 44, 101, 0.48);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 10px 24px rgba(0, 0, 0, 0.12);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    backdrop-filter: blur(12px);
+}
+
 .hero-badge-slider {
     width: fit-content;
     max-width: min(100%, 510px);
@@ -832,6 +850,16 @@
         max-width: 100%;
         height: 40px;
         margin-bottom: 20px;
+    }
+
+    .hero-brand-name {
+        max-width: 100%;
+        margin-bottom: 12px;
+        font-size: 10px;
+        letter-spacing: 0.06em;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
     }
 
     .hero-badge-item {
@@ -4536,6 +4564,5 @@
   height: 60px;
   z-index: 1;
 }
-
 
 

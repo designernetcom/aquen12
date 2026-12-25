@@ -27,7 +27,7 @@ const SECONDARY_ITEMS = [
     num: "01",
     kicker: "Technical Engagement",
     title: "Discussions around RO, STP, ETP and ZLD applications.",
-    text: "Events help WTE present treatment capabilities, process understanding and project-ready solutions for different industrial and infrastructure needs.",
+    text: "Events help Aquen Fluid Technologies LLP present treatment capabilities, process understanding and project-ready solutions for different industrial and infrastructure needs.",
     linkLabel: "View Types",
     href: "#event-types",
   },
@@ -42,8 +42,8 @@ const SECONDARY_ITEMS = [
   {
     num: "03",
     kicker: "Team Presence",
-    title: "Team participation that represents WTE\u2019s execution culture.",
-    text: "Events also highlight the people behind WTE\u2019s design, manufacturing, quality, project execution and customer support functions.",
+    title: "Team participation that represents Aquen Fluid Technologies LLP\u2019s execution culture.",
+    text: "Events also highlight the people behind Aquen Fluid Technologies LLP\u2019s design, manufacturing, quality, project execution and customer support functions.",
     linkLabel: "Read More",
     href: "#events-overview",
   },
@@ -68,7 +68,7 @@ const TIMELINE_ENTRIES: {
     status: "upcoming",
     statusLabel: "Upcoming",
     kicker: "Exhibition / Industry Meet",
-    title: "WTE participation in water and wastewater treatment industry engagement.",
+    title: "Aquen Fluid Technologies LLP participation in water and wastewater treatment industry engagement.",
     text: "Designed for showcasing treatment plant capabilities, application knowledge and customer-focused solutions across industrial and commercial sectors.",
     meta: ["Industry", "Water Treatment", "Public Update"],
   },
@@ -87,7 +87,7 @@ const TIMELINE_ENTRIES: {
     statusLabel: "Archive",
     kicker: "Team Engagement",
     title: "Internal engagement focused on teamwork, delivery discipline and service readiness.",
-    text: "Events also support stronger communication within WTE teams, helping connect project goals with execution standards and customer expectations.",
+    text: "Events also support stronger communication within Aquen Fluid Technologies LLP teams, helping connect project goals with execution standards and customer expectations.",
     meta: ["People", "Operations", "Service Focus"],
   },
 ];
@@ -109,7 +109,7 @@ const EVENT_TYPES: EventType[] = [
   {
     key: "exhibitions",
     title: "Exhibitions",
-    text: "Industry platforms where WTE can present its treatment plant capabilities, applications and sector experience.",
+    text: "Industry platforms where Aquen Fluid Technologies LLP can present its treatment plant capabilities, applications and sector experience.",
     linkLabel: "View Events",
     href: "#events-timeline",
     icon: (
@@ -205,17 +205,17 @@ export default function page() {
                   Updates
                 </span>
                 <h1>
-                  WTE Events & Industry <span>Exhibitions</span>
+                  Aquen Fluid Technologies LLP Events & Industry <span>Exhibitions</span>
                 </h1>
                 <p>
-                  Industry events, project moments, exhibitions and team engagements that reflect WTE’s active presence in water and wastewater treatment.
+                  Industry events, project moments, exhibitions and team engagements that reflect Aquen Fluid Technologies LLP’s active presence in water and wastewater treatment.
                 </p>
                 <div className="life-hero-actions">
                   <a className="btn btn-green" href="#gallery">
                     View Event Highlights
                   </a>
                   <a className="btn btn-outline-white" href="#contact-footer">
-                    Connect With WTE
+                    Connect With Aquen Fluid Technologies LLP
                   </a>
                 </div>
               </div>
@@ -232,18 +232,18 @@ export default function page() {
           <div className="ev-main">
             <span className="ev-label">Events Overview</span>
             <h2 className="ev-title">
-              Where WTE&rsquo;s work connects with people, projects and
+              Where Aquen Fluid Technologies LLP&rsquo;s work connects with people, projects and
               industry conversations.
             </h2>
             <p className="ev-copy">
-              WTE&rsquo;s events page highlights the company&rsquo;s active
+              Aquen Fluid Technologies LLP&rsquo;s events page highlights the company&rsquo;s active
               involvement in exhibitions, technical discussions, customer
               interactions, team engagements and project-related moments
               across the water and wastewater treatment sector.
             </p>
             <p className="ev-copy">
               From industry participation to site-level milestones, these
-              updates show how WTE communicates its engineering
+              updates show how Aquen Fluid Technologies LLP communicates its engineering
               capabilities, manufacturing strength and execution-focused
               approach beyond the project floor.
             </p>
@@ -258,7 +258,7 @@ export default function page() {
           <div className="ev-stub">
             <h3 className="ev-stub-title">Event focus areas</h3>
             <p className="ev-stub-copy">
-              Events at WTE are connected to practical work — project
+              Events at Aquen Fluid Technologies LLP are connected to practical work — project
               delivery, treatment technologies, customer needs and
               sector-level collaboration.
             </p>
@@ -279,9 +279,9 @@ export default function page() {
       <div className="eh-container">
         <div className="eh-header">
           <span className="eh-label">Event Highlights</span>
-          <h2 className="eh-title">Important WTE moments captured through events.</h2>
+          <h2 className="eh-title">Important Aquen Fluid Technologies LLP moments captured through events.</h2>
           <p className="eh-sub">
-            A focused view of WTE&rsquo;s participation, project activity and
+            A focused view of Aquen Fluid Technologies LLP&rsquo;s participation, project activity and
             industry-facing communication across key events and milestones.
           </p>
         </div>
@@ -300,11 +300,11 @@ export default function page() {
               <span className="eh-kicker">Featured Event</span>
               <span className="eh-eyebrow">Industry Participation</span>
               <h3 className="eh-frame-title">
-                WTE connects with industry stakeholders through water and
+                Aquen Fluid Technologies LLP connects with industry stakeholders through water and
                 wastewater treatment events.
               </h3>
               <p className="eh-frame-text">
-                WTE&rsquo;s event presence reflects its commitment to
+                Aquen Fluid Technologies LLP&rsquo;s event presence reflects its commitment to
                 practical solutions, technical conversations and stronger
                 engagement with customers, partners and industry
                 professionals.
@@ -339,7 +339,7 @@ export default function page() {
       <div className="et-container">
         <div className="et-header">
           <span className="et-label">Event Timeline</span>
-          <h2 className="et-title">A clear archive of WTE event updates.</h2>
+          <h2 className="et-title">A clear archive of Aquen Fluid Technologies LLP event updates.</h2>
           <p className="et-sub">
             Use this section to keep upcoming, ongoing and completed events
             organized with dates, context and purpose.
@@ -382,9 +382,9 @@ export default function page() {
       <div className="ety-container">
         <div className="ety-header">
           <span className="ety-label">Event Types</span>
-          <h2 className="ety-title">Events that represent different sides of WTE.</h2>
+          <h2 className="ety-title">Events that represent different sides of Aquen Fluid Technologies LLP.</h2>
           <p className="ety-sub">
-            WTE event updates can cover external participation, technical
+            Aquen Fluid Technologies LLP event updates can cover external participation, technical
             discussions, project moments and team-led communication.
           </p>
         </div>
@@ -411,12 +411,12 @@ export default function page() {
         <div className="evc-header">
           <span className="evc-label">Event Communication</span>
           <h2 className="evc-title">
-            Connect with WTE for event participation and project
+            Connect with Aquen Fluid Technologies LLP for event participation and project
             communication.
           </h2>
           <p className="evc-sub">
             Whether it is an exhibition, technical discussion, project
-            milestone or industry interaction, WTE&rsquo;s event
+            milestone or industry interaction, Aquen Fluid Technologies LLP&rsquo;s event
             communication is built around clear information, practical
             solutions and meaningful engagement.
           </p>
@@ -451,13 +451,13 @@ export default function page() {
               Planning to attend or host a water treatment event?
             </h2>
             <p className="icb-sub">
-                Connect with WTE for exhibitions, conferences, project showcases or collaboration opportunities in water and wastewater treatment.
+                Connect with Aquen Fluid Technologies LLP for exhibitions, conferences, project showcases or collaboration opportunities in water and wastewater treatment.
             </p>
           </div>
  
           <div className="icb-actions">
             <a className="icb-btn icb-btn--quote" href="#contact-footer">
-              Contact WTE <ArrowRight size={16} />
+              Contact Aquen Fluid Technologies LLP <ArrowRight size={16} />
             </a>
             <a
               className="icb-btn icb-btn--whatsapp"

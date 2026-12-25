@@ -158,7 +158,7 @@ const CATEGORIES: Category[] = [
 
 
 
-// Why WTE
+// Why Aquen Fluid Technologies LLP
 
 type Pillar = {
   key: string;
@@ -368,7 +368,7 @@ const APPROACH_STEPS = [
               Industries We Serve
             </h1>
             <p className="industry-sub">
-              WTE delivers customized water and wastewater treatment solutions across municipal, industrial and infrastructure sectors. From supply quality and process reliability to recycling, compliance and discharge management, each system is engineered around industry-specific operating needs.
+              Aquen Fluid Technologies LLP delivers customized water and wastewater treatment solutions across municipal, industrial and infrastructure sectors. From supply quality and process reliability to recycling, compliance and discharge management, each system is engineered around industry-specific operating needs.
             </p>
             <div className="industry-hero-actions">
               <a className="btn btn-green" href="#industry-grid">

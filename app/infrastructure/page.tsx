@@ -384,24 +384,24 @@ interface FaqEntry {
  
 const FAQS: FaqEntry[] = [
   {
-    question: "What does WTE manufacture?",
+    question: "What does Aquen Fluid Technologies LLP manufacture?",
     answer:
-      "WTE manufactures water treatment plants, wastewater treatment systems, pressure vessels, RO plants, STP plants, ETP plants, ZLD systems, filtration units and custom engineered process equipment.",
+      "Aquen Fluid Technologies LLP manufactures water treatment plants, wastewater treatment systems, pressure vessels, RO plants, STP plants, ETP plants, ZLD systems, filtration units and custom engineered process equipment.",
   },
   {
-    question: "What is the manufacturing strength of WTE?",
+    question: "What is the manufacturing strength of Aquen Fluid Technologies LLP?",
     answer:
-      "WTE infrastructure includes a 2 lac sq.ft shop floor, 15,000 sq.ft corporate office, 150 tons/month capacity, EOT crane support, hydra handling and dedicated storage area.",
+      "Aquen Fluid Technologies LLP infrastructure includes a 2 lac sq.ft shop floor, 15,000 sq.ft corporate office, 150 tons/month capacity, EOT crane support, hydra handling and dedicated storage area.",
   },
   {
-    question: "Does WTE execute turnkey projects?",
+    question: "Does Aquen Fluid Technologies LLP execute turnkey projects?",
     answer:
-      "Yes. WTE supports turnkey execution from engineering and manufacturing to testing, dispatch, erection, commissioning and long-term O&M support.",
+      "Yes. Aquen Fluid Technologies LLP supports turnkey execution from engineering and manufacturing to testing, dispatch, erection, commissioning and long-term O&M support.",
   },
   {
     question: "Which quality tests are supported?",
     answer:
-      "WTE supports dye penetrant testing, magnetic particle testing, hydrostatic testing, pneumatic testing, radiography, weld checks, dimensional checks and final inspection.",
+      "Aquen Fluid Technologies LLP supports dye penetrant testing, magnetic particle testing, hydrostatic testing, pneumatic testing, radiography, weld checks, dimensional checks and final inspection.",
   },
 ];
 
@@ -535,7 +535,7 @@ export default function Page() {
           <div className="fov-media">
             <span className="fov-media-frame" aria-hidden="true" />
             <div className="fov-media-photo">
-              <img src="/banner/infrastructure-img.png" alt="WTE Infrastructure Facility" />
+              <img src="/banner/infrastructure-img.png" alt="Aquen Fluid Technologies LLP infrastructure facility" />
             </div>
             <div className="fov-media-tag">Manufacturing Facility</div>
           </div>
@@ -734,7 +734,7 @@ export default function Page() {
             Infrastructure &amp; manufacturing FAQs
           </h2>
           <p className="wte-ifaq-lead">
-            Quick answers about WTE manufacturing strength, quality checks
+            Quick answers about Aquen Fluid Technologies LLP manufacturing strength and quality checks
             and water treatment project execution.
           </p>
         </div>
@@ -795,7 +795,7 @@ export default function Page() {
               Looking for a Reliable Water Treatment Plant Manufacturer?
             </h2>
             <p className="icb-sub">
-              Partner with WTE for STP, ETP, ZLD, RO and custom water treatment projects backed by professional infrastructure, engineering expertise and in-house manufacturing strength.
+              Partner with Aquen Fluid Technologies LLP for STP, ETP, ZLD, RO and custom water treatment projects backed by professional infrastructure, engineering expertise and in-house manufacturing strength.
             </p>
           </div>
  

@@ -718,6 +718,7 @@ export default function Home() {
 
           <div className="container hero-grid">
             <div className="hero-copy">
+              <div className="hero-brand-name">Aquen Fluid Technologies LLP</div>
               <div className="hero-badge-slider">
                 <div
                   className="hero-badge-track"
@@ -1073,8 +1074,8 @@ export default function Home() {
 
         <div className="flow-rule" />
 
-        {/* ================= OVERVIEW ================= */}
-        {/* <section id="about" className="section overview">
+        {/* ================= ABOUT US ================= */}
+        <section id="about" className="section overview">
         <div className="container overview-grid">
           <Reveal className="overview-art">
             <div className="overview-shape" />
@@ -1098,14 +1099,14 @@ export default function Home() {
           </Reveal>
 
           <Reveal delay={150}>
-            <div className="eyebrow-row"><span className="gauge-tick" /><span className="eyebrow">Company Overview</span></div>
+            <div className="eyebrow-row"><span className="gauge-tick" /><span className="eyebrow">About Aquen Fluid Technologies LLP</span></div>
             <h2 className="section-title" style={{maxWidth:560}}>
               A full-service engineering partner for water, not just a contractor
             </h2>
             <p className="section-sub" style={{maxWidth:520}}>
               We are a leading provider of water and wastewater treatment solutions,
               delivering innovative, reliable and sustainable systems for industrial,
-              commercial, institutional and municipal applications. AQUEN brings design,
+              commercial, institutional and municipal applications. Aquen Fluid Technologies LLP brings design,
               manufacturing, installation, commissioning, retrofitting, operation and
               maintenance together to deliver complete treatment solutions.
             </p>
@@ -1119,7 +1120,7 @@ export default function Home() {
             </div>
           </Reveal>
         </div>
-      </section> */}
+      </section>
 
         {/* ================= SERVICES ================= */}
         <section id="services" className="services-pro">

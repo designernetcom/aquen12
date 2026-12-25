@@ -182,19 +182,19 @@ const VALUES: ValueTile[] = [
 //  section 5
 
 const GS_MILESTONES = [
-  { icon: Droplet, year: "2007", title: "The Beginning", tag: "Foundation of WTE", text: "WTE started its journey in water treatment equipment and project solutions, building the foundation for future engineering growth.", phase: "Foundation", stage: "2007–2014" },
+  { icon: Droplet, year: "2007", title: "The Beginning", tag: "Foundation of Aquen Fluid Technologies LLP", text: "Aquen Fluid Technologies LLP started its journey in water treatment equipment and project solutions, building the foundation for future engineering growth.", phase: "Foundation", stage: "2007–2014" },
   { icon: Filter, year: "2008", title: "First Product", tag: "Filtration Plant", text: "The company delivered its first filtration plant, marking the transition from concept to a functioning commercial product line.", phase: "Foundation", stage: "2007–2014" },
-  { icon: Building2, year: "2009", title: "Builder Sector STP", tag: "Wastewater Projects", text: "WTE entered the residential builder segment with sewage treatment plant projects, broadening its wastewater project portfolio.", phase: "Foundation", stage: "2007–2014" },
-  { icon: Factory, year: "2010", title: "Manufacturing Unit", tag: "Bhosari, Pune", text: "A dedicated manufacturing unit was established in Bhosari, Pune, giving WTE in-house fabrication capability for the first time.", phase: "Foundation", stage: "2007–2014" },
-  { icon: FlaskConical, year: "2011–12", title: "Sector Expansion", tag: "Sugar & Distillery", text: "WTE extended its treatment systems into the sugar and distillery sectors, taking on more complex process water requirements.", phase: "Foundation", stage: "2007–2014" },
+  { icon: Building2, year: "2009", title: "Builder Sector STP", tag: "Wastewater Projects", text: "Aquen Fluid Technologies LLP entered the residential builder segment with sewage treatment plant projects, broadening its wastewater project portfolio.", phase: "Foundation", stage: "2007–2014" },
+  { icon: Factory, year: "2010", title: "Manufacturing Unit", tag: "Bhosari, Pune", text: "A dedicated manufacturing unit was established in Bhosari, Pune, giving Aquen Fluid Technologies LLP in-house fabrication capability for the first time.", phase: "Foundation", stage: "2007–2014" },
+  { icon: FlaskConical, year: "2011–12", title: "Sector Expansion", tag: "Sugar & Distillery", text: "Aquen Fluid Technologies LLP extended its treatment systems into the sugar and distillery sectors, taking on more complex process water requirements.", phase: "Foundation", stage: "2007–2014" },
   { icon: Globe, year: "2013–14", title: "Export & ISO", tag: "Dubai / TÜV Nord", text: "The company completed its first export project to Dubai and achieved ISO certification through TÜV Nord, formalizing quality systems.", phase: "Foundation", stage: "2007–2014" },
-  { icon: Landmark, year: "2015", title: "Govt Tender STP", tag: "New Identity", text: "WTE secured its first government tender STP project and refreshed its corporate identity to match its growing project scale.", phase: "Expansion", stage: "2015–2018" },
-  { icon: TrendingUp, year: "2016", title: "Builder Growth", tag: "Market Expansion", text: "Continued growth in the builder and residential township segment expanded WTE's presence across Maharashtra.", phase: "Expansion", stage: "2015–2018" },
+  { icon: Landmark, year: "2015", title: "Govt Tender STP", tag: "New Identity", text: "Aquen Fluid Technologies LLP secured its first government tender STP project and refreshed its corporate identity to match its growing project scale.", phase: "Expansion", stage: "2015–2018" },
+  { icon: TrendingUp, year: "2016", title: "Builder Growth", tag: "Market Expansion", text: "Continued growth in the builder and residential township segment expanded Aquen Fluid Technologies LLP's presence across Maharashtra.", phase: "Expansion", stage: "2015–2018" },
   { icon: Warehouse, year: "2017–18", title: "Chakan Unit", tag: "Infrastructure", text: "A larger manufacturing facility was set up at Chakan, expanding fabrication capacity and equipment handling infrastructure.", phase: "Expansion", stage: "2015–2018" },
-  { icon: Award, year: "2019–20", title: "ASME & QMS", tag: "Certification", text: "WTE obtained ASME certification and formalized its Quality Management System, strengthening its pressure vessel manufacturing credibility.", phase: "Certification & Scale", stage: "2019–2022" },
+  { icon: Award, year: "2019–20", title: "ASME & QMS", tag: "Certification", text: "Aquen Fluid Technologies LLP obtained ASME certification and formalized its Quality Management System, strengthening its pressure vessel manufacturing credibility.", phase: "Certification & Scale", stage: "2019–2022" },
   { icon: Trophy, year: "2021", title: "Recognition & WTPs", tag: "Major Milestones", text: "The company received industry recognition while scaling up delivery of water treatment plant projects across sectors.", phase: "Certification & Scale", stage: "2019–2022" },
-  { icon: Pill, year: "2022", title: "Pharma ZLD", tag: "ASME Vessel", text: "WTE delivered a Zero Liquid Discharge system for a pharmaceutical client, backed by in-house ASME-certified vessel manufacturing.", phase: "Certification & Scale", stage: "2019–2022" },
-  { icon: Rocket, year: "2023", title: "New Heights", tag: "Global Footprint", text: "WTE's project footprint extended further internationally, reinforcing its position as a growing global treatment solutions provider.", phase: "Growth", stage: "2023–2024" },
+  { icon: Pill, year: "2022", title: "Pharma ZLD", tag: "ASME Vessel", text: "Aquen Fluid Technologies LLP delivered a Zero Liquid Discharge system for a pharmaceutical client, backed by in-house ASME-certified vessel manufacturing.", phase: "Certification & Scale", stage: "2019–2022" },
+  { icon: Rocket, year: "2023", title: "New Heights", tag: "Global Footprint", text: "Aquen Fluid Technologies LLP's project footprint extended further internationally, reinforcing its position as a growing global treatment solutions provider.", phase: "Growth", stage: "2023–2024" },
   { icon: Building, year: "2024", title: "Corporate Growth", tag: "Team & Office", text: "The team and corporate office expanded to support a growing pipeline of projects and a larger engineering workforce.", phase: "Growth", stage: "2023–2024" },
 ];
 
@@ -522,10 +522,10 @@ const scrollRail = (direction: number) => {
     {/* <section className="gs-section" id="timeline">
       <div className="gs-container">
         <div className="gs-head">
-          <span className="gs-kicker">WTE Growth Journey</span>
+          <span className="gs-kicker">Aquen Fluid Technologies LLP Growth Journey</span>
           <h2 className="gs-title">Leading the Way Since 2007</h2>
           <p className="gs-sub">
-            From our first step in 2007 to global milestones, explore how WTE
+            From our first step in 2007 to global milestones, explore how Aquen Fluid Technologies LLP
             has grown through engineering, manufacturing and customer trust.
           </p>
         </div>
@@ -681,7 +681,7 @@ const scrollRail = (direction: number) => {
               Planning a water or wastewater treatment project?
             </h2>
             <p className="icb-sub">
-                Connect with WTE to discuss your requirement, site condition, capacity, compliance target and suitable treatment approach.
+                Connect with Aquen Fluid Technologies LLP to discuss your requirement, site condition, capacity, compliance target and suitable treatment approach.
             </p>
           </div>
  

@@ -1,5 +1,4 @@
 "use client";
-import { useState } from "react";
 import Header from "../layouts/header";
 import Footer from "../layouts/footer";
 import { ReactNode } from "react";
@@ -15,7 +14,6 @@ const CEO_EMAIL = "ceo@aquenfluid.com";
 
 //  section 3
 
-type PurposeKey = "enquire" | "vendor" | "career" | "other";
 type IconKey =
   | "water"
   | "link"
@@ -98,148 +96,6 @@ const ICONS: Record<IconKey, ReactNode> = {
   ),
 };
  
-interface Purpose {
-  key: PurposeKey;
-  icon: IconKey;
-  label: string;
-  desc: string;
-}
- 
-const PURPOSES: Purpose[] = [
-  {
-    key: "enquire",
-    icon: "water",
-    label: "Enquire",
-    desc: "STP, ETP, WTP, RO, ZLD, O&M, project discussion or quotation.",
-  },
-  {
-    key: "vendor",
-    icon: "link",
-    label: "Vendor",
-    desc: "Supplier registration, purchase communication and vendor proposals.",
-  },
-  {
-    key: "career",
-    icon: "briefcase",
-    label: "Career",
-    desc: "Job applications, resume submission and HR communication.",
-  },
-  {
-    key: "other",
-    icon: "comments",
-    label: "Other",
-    desc: "General messages, media, office or any other communication.",
-  },
-];
- 
-const DEPTS_BY_PURPOSE: Record<
-  PurposeKey,
-  { name: string; desc: string; tel: string; telHref: string; email: string }[]
-> = {
-  enquire: [
-    {
-      name: "Sales — Domestic",
-      desc: "Project discussions, quotation requests and technical assistance.",
-      tel: CONTACT_PHONE,
-      telHref: CONTACT_PHONE_HREF,
-      email: CONTACT_EMAIL,
-    },
-    {
-      name: "Sales — International",
-      desc: "Project discussions, quotation requests and technical assistance.",
-      tel: CONTACT_PHONE,
-      telHref: CONTACT_PHONE_HREF,
-      email: CONTACT_EMAIL,
-    },
-    {
-      name: "Purchase",
-      desc: "Vendor registrations and supplier relationship queries.",
-      tel: CONTACT_PHONE,
-      telHref: CONTACT_PHONE_HREF,
-      email: CONTACT_EMAIL,
-    },
-    {
-      name: "HR",
-      desc: "Job authentication, confirmation and career communication.",
-      tel: CONTACT_PHONE,
-      telHref: CONTACT_PHONE_HREF,
-      email: CONTACT_EMAIL,
-    },
-  ],
-  vendor: [
-    {
-      name: "Sales",
-      desc: "Project discussions, quotation requests and technical assistance.",
-      tel: CONTACT_PHONE,
-      telHref: CONTACT_PHONE_HREF,
-      email: CONTACT_EMAIL,
-    },
-    {
-      name: "Purchase",
-      desc: "Vendor registrations and supplier relationship queries.",
-      tel: CONTACT_PHONE,
-      telHref: CONTACT_PHONE_HREF,
-      email: CONTACT_EMAIL,
-    },
-    {
-      name: "HR",
-      desc: "Job authentication, confirmation and career communication.",
-      tel: CONTACT_PHONE,
-      telHref: CONTACT_PHONE_HREF,
-      email: CONTACT_EMAIL,
-    },
-  ],
-  career: [
-    {
-      name: "Sales",
-      desc: "Project discussions, quotation requests and technical assistance.",
-      tel: CONTACT_PHONE,
-      telHref: CONTACT_PHONE_HREF,
-      email: CONTACT_EMAIL,
-    },
-    {
-      name: "Purchase",
-      desc: "Vendor registrations and supplier relationship queries.",
-      tel: CONTACT_PHONE,
-      telHref: CONTACT_PHONE_HREF,
-      email: CONTACT_EMAIL,
-    },
-    {
-      name: "HR",
-      desc: "Job authentication, confirmation and career communication.",
-      tel: CONTACT_PHONE,
-      telHref: CONTACT_PHONE_HREF,
-      email: CONTACT_EMAIL,
-    },
-  ],
-  other: [
-    {
-      name: "Sales",
-      desc: "Project discussions, quotation requests and technical assistance.",
-      tel: CONTACT_PHONE,
-      telHref: CONTACT_PHONE_HREF,
-      email: CONTACT_EMAIL,
-    },
-    {
-      name: "Purchase",
-      desc: "Vendor registrations and supplier relationship queries.",
-      tel: CONTACT_PHONE,
-      telHref: CONTACT_PHONE_HREF,
-      email: CONTACT_EMAIL,
-    },
-    {
-      name: "HR",
-      desc: "Job authentication, confirmation and career communication.",
-      tel: CONTACT_PHONE,
-      telHref: CONTACT_PHONE_HREF,
-      email: CONTACT_EMAIL,
-    },
-  ],
-};
-
-
-
-
 // section 4
 
 interface Office {
@@ -263,17 +119,6 @@ const OFFICES: Office[] = [
     embedSrc:
       "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d432.654149520318!2d73.86919631322779!3d18.650010760771657!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c71a18596fad%3A0x3f80bc3a1c989504!2sAquen%20Fluid%20Technologies%20LLP!5e1!3m2!1sen!2sin!4v1798180592869!5m2!1sen!2sin",
   },
-  // {
-  //   key: "factory",
-  //   label: "Manufacturing",
-  //   title: "Factory Office",
-  //   address:
-  //     "PAP-S-77, MIDC Phase – II, Sawardari Village, Chakan, Tal - Khed, Dist – Pune, Maharashtra, India - 410501.",
-  //   mapsHref:
-  //     "https://www.google.com/maps/search/?api=1&query=WTE%20Infra%20Projects%20Pvt.%20Ltd%20PAP-S-77%20MIDC%20Phase%20II%20Sawardari%20Village%20Chakan%20Pune%20410501",
-  //   embedSrc:
-  //     "https://www.google.com/maps?q=WTE%20Infra%20Projects%20Pvt.%20Ltd%20PAP-S-77%20MIDC%20Phase%20II%20Sawardari%20Village%20Chakan%20Pune%20410501&output=embed",
-  // },
 ];
  
 const PinIcon: ReactNode = (
@@ -397,15 +242,6 @@ const CheckIcon: ReactNode = (
 
 
 export default function Page() {
-
-  //  section 3
-
-  const [active, setActive] = useState<PurposeKey>("enquire");
-  const depts = DEPTS_BY_PURPOSE[active];
-
-
-
-
   return (
     <div>
       <Header />
@@ -441,7 +277,7 @@ export default function Page() {
       <div className="qc-container">
         <div className="qc-header">
           {/* <span className="qc-eyebrow">Contact Directory</span> */}
-          {/* <h2 className="qc-title">Get in touch with WTE</h2> */}
+          {/* Contact details are provided in the cards below. */}
         </div>
  
         <div className="qc-grid">
@@ -536,38 +372,16 @@ export default function Page() {
       <div className="wte-cf-container">
         <div className="wte-cf-head">
           <span className="wte-cf-eyebrow">Contact Us</span>
-          <h2 className="wte-cf-title">How can Aquen Fluid help you today?</h2>
+          <h2 className="wte-cf-title">How can Aquen Fluid Technologies LLP help you today?</h2>
           <p className="wte-cf-lead">
-            Select the right option first so your request reaches the correct
-            team and the data stays clean in the system.
+            Share your requirement once and the Aquen Fluid Technologies LLP team will review it and respond.
           </p>
         </div>
  
-        <div className="wte-cf-tabs" role="tablist" aria-label="Contact purpose options">
-          {PURPOSES.map((p) => (
-            <button
-              key={p.key}
-              type="button"
-              role="tab"
-              aria-selected={active === p.key}
-              aria-controls={`wte-cf-panel-${p.key}`}
-              className={`wte-cf-tab${active === p.key ? " is-active" : ""}`}
-              onClick={() => setActive(p.key)}
-            >
-              <span className="wte-cf-tab-icon">{ICONS[p.icon]}</span>
-              <span className="wte-cf-tab-text">
-                <strong>{p.label}</strong>
-                <em>{p.desc}</em>
-              </span>
-            </button>
-          ))}
-        </div>
- 
-        <div className="wte-cf-panel" id={`wte-cf-panel-${active}`} role="tabpanel">
-          <div className="wte-cf-grid">
+        <div className="wte-cf-panel" id="wte-cf-panel-enquire" role="tabpanel">
+          <div className="wte-cf-grid wte-cf-grid--single">
             {/* ENQUIRE FORM */}
-            {active === "enquire" && (
-              <div className="wte-cf-card">
+            <div className="wte-cf-card">
                 <div className="wte-cf-card-head">
                   <h3>Share your water or wastewater treatment requirement</h3>
                   <p>
@@ -611,20 +425,6 @@ export default function Page() {
                         <option>Other</option>
                       </select>
                     </div>
-                    <div className="wte-cf-field">
-                      <label htmlFor="capacity">Capacity *</label>
-                      <input id="capacity" name="Capacity" placeholder="Example: 100 KLD / 1 MLD" type="text" required />
-                    </div>
-                    <div className="wte-cf-field wte-cf-field-full">
-                      <label htmlFor="industry">Industry / Application *</label>
-                      <input
-                        id="industry"
-                        name="Industry"
-                        placeholder="Example: Pharma, Food, Textile, Residential, Municipal"
-                        type="text"
-                        required
-                      />
-                    </div>
                     <div className="wte-cf-field wte-cf-field-full">
                       <label htmlFor="message">Message *</label>
                       <textarea
@@ -639,197 +439,11 @@ export default function Page() {
                     <button className="wte-cf-btn" type="submit">
                       Submit Requirement
                     </button>
-                    <p><span>By submitting, your message will be sent to WTE&apos;s enquiry team for follow-up.</span></p>
+                    <p><span>By submitting, your message will be sent to Aquen Fluid Technologies LLP&apos;s enquiry team for follow-up.</span></p>
                   </div>
                 </form>
-              </div>
-            )}
+            </div>
  
-            {/* VENDOR FORM */}
-            {active === "vendor" && (
-              <div className="wte-cf-card">
-                <div className="wte-cf-card-head">
-                  <h3>Share your vendor / supplier details</h3>
-                  <p>
-                    This form is only for suppliers, vendors, manufacturers and
-                    service providers who want to connect with WTE&apos;s purchase
-                    team.
-                  </p>
-                </div>
-                <form action="https://wteinfra.com/api/submit-vendor.php" method="POST">
-                  <input type="hidden" name="contact_purpose" defaultValue="Vendor" />
-                  <input type="hidden" name="source_page" defaultValue="Contact Us Page" />
-                  <div className="wte-cf-fields">
-                    <div className="wte-cf-field">
-                      <label htmlFor="vendor_company">Company Name *</label>
-                      <input id="vendor_company" name="company_name" placeholder="Vendor / supplier company" required type="text" />
-                    </div>
-                    <div className="wte-cf-field">
-                      <label htmlFor="vendor_person">Contact Person *</label>
-                      <input id="vendor_person" name="contact_person" placeholder="Contact person name" required type="text" />
-                    </div>
-                    <div className="wte-cf-field">
-                      <label htmlFor="vendor_email">Email *</label>
-                      <input id="vendor_email" name="email" placeholder="purchase / contact email" required type="email" />
-                    </div>
-                    <div className="wte-cf-field">
-                      <label htmlFor="vendor_mobile">Mobile *</label>
-                      <input id="vendor_mobile" name="phone" placeholder="+91 XXXXX XXXXX" required type="tel" />
-                    </div>
-                    <div className="wte-cf-field">
-                      <label htmlFor="vendor_category">Product / Service Category *</label>
-                      <input
-                        id="vendor_category"
-                        name="vendor_category"
-                        placeholder="Ex.: Pumps, Panels, Fabrication, Chemicals"
-                        required
-                        type="text"
-                      />
-                    </div>
-                    <div className="wte-cf-field">
-                      <label htmlFor="vendor_location">Location *</label>
-                      <input id="vendor_location" name="location" placeholder="City / State" required type="text" />
-                    </div>
-                    <div className="wte-cf-field wte-cf-field-full">
-                      <label htmlFor="vendor_message">Message *</label>
-                      <textarea
-                        id="vendor_message"
-                        name="message"
-                        placeholder="Share your supply capability, product range, certifications or business proposal."
-                        required
-                      />
-                    </div>
-                  </div>
-                  <div className="wte-cf-submit">
-                    <button className="wte-cf-btn" type="submit">
-                      Submit Vendor Details
-                    </button>
-                    <span>This will be routed separately to vendor / purchase communication.</span>
-                  </div>
-                </form>
-              </div>
-            )}
- 
-            {/* CAREER FORM */}
-            {active === "career" && (
-              <div className="wte-cf-card">
-                <div className="wte-cf-card-head">
-                  <h3>Apply for career opportunities at WTE</h3>
-                  <p>This form is only for candidates, resume submissions and HR communication.</p>
-                </div>
-                <form action="https://wteinfra.com/api/submit-career.php" method="POST" encType="multipart/form-data">
-                  <input type="hidden" name="Contact Purpose" defaultValue="Career" />
-                  <input type="hidden" name="Source Page" defaultValue="Contact Us Page" />
-                  <div className="wte-cf-fields">
-                    <div className="wte-cf-field">
-                      <label htmlFor="career_name">Name *</label>
-                      <input id="career_name" name="Name" placeholder="Your full name" required type="text" />
-                    </div>
-                    <div className="wte-cf-field">
-                      <label htmlFor="career_email">Email *</label>
-                      <input id="career_email" name="Email" placeholder="your email" required type="email" />
-                    </div>
-                    <div className="wte-cf-field">
-                      <label htmlFor="career_mobile">Mobile *</label>
-                      <input id="career_mobile" name="Mobile" placeholder="+91 XXXXX XXXXX" required type="tel" />
-                    </div>
-                    <div className="wte-cf-field">
-                      <label htmlFor="career_role">Position Applied For *</label>
-                      <input id="career_role" name="Position" placeholder="Example: Engineer, Sales, HR" required type="text" />
-                    </div>
-                    <div className="wte-cf-field">
-                      <label htmlFor="career_exp">Experience *</label>
-                      <input id="career_exp" name="Experience" placeholder="Example: 3 years" required type="text" />
-                    </div>
-                    <div className="wte-cf-field">
-                      <label htmlFor="career_resume">Resume *</label>
-                      <input id="career_resume" name="Resume" required type="file" accept=".pdf,.doc,.docx" />
-                    </div>
-                    <div className="wte-cf-field wte-cf-field-full">
-                      <label htmlFor="career_message">Message *</label>
-                      <textarea
-                        id="career_message"
-                        name="Message"
-                        placeholder="Share your skills, experience and reason for applying."
-                        required
-                      />
-                    </div>
-                  </div>
-                  <div className="wte-cf-submit">
-                    <button className="wte-cf-btn" type="submit">
-                      Submit Application
-                    </button>
-                    <span>This will be routed to WTE&apos;s HR team.</span>
-                  </div>
-                </form>
-              </div>
-            )}
- 
-            {/* OTHER FORM */}
-            {active === "other" && (
-              <div className="wte-cf-card">
-                <div className="wte-cf-card-head">
-                  <h3>Send your message to WTE</h3>
-                  <p>Use this form for general messages, media, office communication or other queries.</p>
-                </div>
-                <form action="https://wteinfra.com/api/submit-other.php" method="POST">
-                  <input type="hidden" name="Contact Purpose" defaultValue="Other" />
-                  <input type="hidden" name="Source Page" defaultValue="Contact Us Page" />
-                  <div className="wte-cf-fields">
-                    <div className="wte-cf-field">
-                      <label htmlFor="other_name">Name *</label>
-                      <input id="other_name" name="Name" placeholder="Your full name" required type="text" />
-                    </div>
-                    <div className="wte-cf-field">
-                      <label htmlFor="other_email">Email *</label>
-                      <input id="other_email" name="Email" placeholder="you@company.com" required type="email" />
-                    </div>
-                    <div className="wte-cf-field">
-                      <label htmlFor="other_mobile">Mobile *</label>
-                      <input id="other_mobile" name="Mobile" placeholder="+91 XXXXX XXXXX" required type="tel" />
-                    </div>
-                    <div className="wte-cf-field">
-                      <label htmlFor="other_subject">Subject *</label>
-                      <input id="other_subject" name="Subject" placeholder="Message subject" required type="text" />
-                    </div>
-                    <div className="wte-cf-field wte-cf-field-full">
-                      <label htmlFor="other_message">Message *</label>
-                      <textarea id="other_message" name="Message" placeholder="Write your message here." required />
-                    </div>
-                  </div>
-                  <div className="wte-cf-submit">
-                    <button className="wte-cf-btn" type="submit">
-                      Send Message
-                    </button>
-                    <span>Your message will be routed to the concerned WTE team.</span>
-                  </div>
-                </form>
-              </div>
-            )}
- 
-            {/* DEPARTMENT CARD */}
-            <aside className="wte-cf-info">
-              <div className="wte-cf-info-head">
-                <h4>Reach the Right Department</h4>
-                <p>Use the department contacts below for faster response based on your requirement.</p>
-              </div>
-              <div className="wte-cf-dept-list">
-                {depts.map((d) => (
-                  <div className="wte-cf-dept" key={d.name}>
-                    <h5>{d.name}</h5>
-                    <p>{d.desc}</p>
-                    <div className="wte-cf-dept-links">
-                      <a href={`tel:${d.telHref}`}>
-                        {ICONS.phone} {d.tel}
-                      </a>
-                      <a href={`mailto:${d.email}`}>
-                        {ICONS.mail} {d.email}
-                      </a>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </aside>
           </div>
         </div>
       </div>
@@ -843,7 +457,7 @@ export default function Page() {
             Corporate office, factory &amp; sales presence
           </h2>
           <p className="wte-loc-lead">
-            WTE supports clients across India and worldwide through
+            Aquen Fluid Technologies LLP supports clients across India and worldwide through
             engineering, manufacturing and service capabilities.
           </p>
         </div>
@@ -887,7 +501,7 @@ export default function Page() {
           <div className="wte-net-copy">
             <span className="wte-net-eyebrow">Sales network</span>
             <h2 className="wte-net-title">
-              Connect with WTE across major Indian cities
+              Connect with Aquen Fluid Technologies LLP across major Indian cities
             </h2>
             <p className="wte-net-lead">
               Sales support is available across Delhi, Mumbai, Hyderabad,
@@ -912,7 +526,7 @@ export default function Page() {
             <h3>Water &amp; wastewater solutions for worldwide requirements.</h3>
             <p>
               From compact package plants to large industrial treatment
-              systems, WTE delivers engineered solutions for diverse
+              systems, Aquen Fluid Technologies LLP delivers engineered solutions for diverse
               applications and compliance needs.
             </p>
             <div className="wte-net-stats">
