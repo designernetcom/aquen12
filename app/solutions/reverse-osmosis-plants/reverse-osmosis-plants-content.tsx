@@ -395,7 +395,7 @@ export default function ReverseOsmosisPlantsContent() {
           <div className={styles.container}>
             <div className={styles.ctaGrid}>
               <div><span className={styles.eyebrow}>09 · Start with your water report</span><h2>Let’s size the right RO plant for your application.</h2><p>Share your required permeate flow, feed-water analysis and end use. AQUEN can prepare a project-specific configuration and quotation.</p><div className={styles.ctaChecklist}><span><Check size={16} />Capacity and operating hours</span><span><Check size={16} />Feed-water test report</span><span><Check size={16} />Preferred MOC and controls</span><span><Check size={16} />Permeate and reject requirements</span></div></div>
-              <div className={styles.ctaCard}><span>Talk to AQUEN</span><strong>AQUEN Fluid Technologies LLP</strong><a href="tel:+919622554445">+91 962255 4445 <ArrowRight size={15} /></a><a href="mailto:info@aquenfluid.com">info@aquenfluid.com <ArrowRight size={15} /></a><Link className={styles.ctaButton} href="/contact">Request a Quote <ArrowRight size={16} /></Link></div>
+              <div className={styles.ctaCard}><span>Talk to AQUEN</span><strong>AQUEN Fluid Technologies LLP</strong><a href="tel:+919096645119">+91 9096645119 <ArrowRight size={15} /></a><a href="mailto:info@aquenfluid.com">info@aquenfluid.com <ArrowRight size={15} /></a><Link className={styles.ctaButton} href="/contact">Request a Quote <ArrowRight size={16} /></Link></div>
             </div>
           </div>
         </section>
