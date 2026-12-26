@@ -451,9 +451,9 @@ function FluorideRemovalPlantContent() {
               <div className={styles.ctaCard}>
                 <div><span>Company</span><strong>AQUEN Fluid Technologies LLP</strong></div>
                 <div><span>Phone</span><a href="tel:+919096645119"><Phone size={14} /> +91 9096645119</a></div>
-                <div><span>Email</span><a href="mailto:info@aquenfluid.com?subject=Fluoride%20Removal%20Plant%20Enquiry"><Mail size={14} /> info@aquenfluid.com</a></div>
+                <div><span>Email</span><a href="mailto:ceo@aquenfluid.com?subject=Fluoride%20Removal%20Plant%20Enquiry"><Mail size={14} /> ceo@aquenfluid.com</a></div>
                 <div><span>Office / factory</span><strong>Charholi Budruk, Pimpri-Chinchwad, Maharashtra - 412105</strong></div>
-                <div className={styles.ctaActions}><Link href="/contact" className={styles.primaryButton}>Request a Quote <ArrowRight size={17} /></Link><a href="mailto:info@aquenfluid.com?subject=Fluoride%20Removal%20Plant%20Enquiry" className={styles.contactButton}>Email the team</a></div>
+                <div className={styles.ctaActions}><Link href="/contact" className={styles.primaryButton}>Request a Quote <ArrowRight size={17} /></Link><a href="mailto:ceo@aquenfluid.com?subject=Fluoride%20Removal%20Plant%20Enquiry" className={styles.contactButton}>Email the team</a></div>
               </div>
             </div>
           </div>
